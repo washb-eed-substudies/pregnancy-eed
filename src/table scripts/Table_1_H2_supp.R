@@ -78,8 +78,9 @@ saveRDS(BH_H2, file = here("BH_H2.RDS"))
 saveRDS(BH_H2_adj, file = here("BH_H2_adj.RDS"))
 
 exposure <- c("agp", "crp", "sumscore_t0_mom_Z")
-outcome <- c("ln_L_conc_t1", "ln_M_conc_t1", "ln_mpo1", "ln_aat1", "ln_neo1", "ln_L_conc_t2", "ln_M_conc_t2", "ln_mpo2", "ln_aat2", "ln_neo2", "ln_reg2", "ln_L_conc_t3", "ln_M_conc_t3","ln_mpo3", "ln_aat3", "ln_neo3")
 expo_var <- c("Ln Alpha(1)-acid glycoprotein (g/L)", "Ln C-reactive protein (mg/L)", "Maternal Sumscore of 13 plasma cytokines")
+
+outcome <- c("ln_L_conc_t1", "ln_M_conc_t1", "ln_mpo1", "ln_aat1", "ln_neo1", "ln_L_conc_t2", "ln_M_conc_t2", "ln_mpo2", "ln_aat2", "ln_neo2", "ln_reg2", "ln_L_conc_t3", "ln_M_conc_t3","ln_mpo3", "ln_aat3", "ln_neo3")
 out_var <- c("Ln Lactulose 3 months (mmol/L)", "Ln Mannitol 3 months (mmol/L)", "Ln MPO Age 3 months (ng/mL)", "Ln A1AT Age 3 months(mg/g)", "Ln NEO Age 3 months (nmol/L)", "Ln Lactulose 14 months (mmol/L)", "Ln Mannitol 14 months (mmol/L)", "Ln MPO Age 14 months (ng/mL)", "Ln A1AT Age 14 months(mg/g)", "Ln NEO Age 14 months (nmol/L)", "Ln REG1β Age 14 months (µg/mL)", "Ln Lactulose 28 months (mmol/L)", "Ln Mannitol 28 months (mmol/L)", "Ln MPO Age 28 months (ng/mL)", "Ln A1AT Age 28 months(mg/g)", "Ln NEO Age 28 months (nmol/L)")
 
 tbl2 <- growth_tbl("Serum maternal inflammation biomarkers", expo_var, out_var, exposure, outcome, BH_H2, BH_H2_adj, T)
