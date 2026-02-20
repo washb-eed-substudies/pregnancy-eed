@@ -1511,7 +1511,7 @@ window.initializeCodeFolding = function(show) {
     $(this).detach().appendTo(div);
 
     // add a show code button right above
-    var showCodeText = $('<span>' + (showThis ? 'Hide' : 'Code') + '</span>');
+    var showCodeText = $('<span>' + (showThis ? 'Hide' : 'Show') + '</span>');
     var showCodeButton = $('<button type="button" class="btn btn-default btn-xs btn-secondary btn-sm code-folding-btn pull-right float-right"></button>');
     showCodeButton.append(showCodeText);
     showCodeButton
@@ -1537,7 +1537,7 @@ window.initializeCodeFolding = function(show) {
     //   * Change text
     //   * add a class for intermediate states styling
     div.on('hide.bs.collapse', function () {
-      showCodeText.text('Code');
+      showCodeText.text('Show');
       showCodeButton.addClass('btn-collapsing');
     });
     div.on('hidden.bs.collapse', function () {
@@ -1754,198 +1754,347 @@ display: none;
 <!-- rnb-text-begin -->
 <!-- rnb-text-end -->
 <!-- rnb-chunk-begin -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxucm0obGlzdD1scygpKVxuXG5ybShsaXN0PWxzKCkpXG5saWJyYXJ5KGJveHIpXG5saWJyYXJ5KGRwbHlyKVxuYGBgIn0= -->
-<pre class="r"><code>rm(list=ls())
+<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dWNtMG9iR2x6ZEQxc2N5Z3BLVnh1WEc1eWJTaHNhWE4wUFd4ektDa3BYRzVzYVdKeVlYSjVLR0p2ZUhJcFhHNXNhV0p5WVhKNUtHUndiSGx5S1Z4dVlHQmdYRzVnWUdBaWZRPT0gLS0+XG5cbmBgYHJcbmBgYHJcbnJtKGxpc3Q9bHMoKSlcblxucm0obGlzdD1scygpKVxubGlicmFyeShib3hyKVxubGlicmFyeShkcGx5cilcbmBgYFxuYGBgXG5cbjwhLS0gcm5iLXNvdXJjZS1lbmQgLS0+XG4ifQ== -->
+<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxucm0obGlzdD1scygpKVxuXG5ybShsaXN0PWxzKCkpXG5saWJyYXJ5KGJveHIpXG5saWJyYXJ5KGRwbHlyKVxuYGBgXG5gYGAifQ== -->
+<pre class="r"><code>```r
+rm(list=ls())
 
 rm(list=ls())
 library(boxr)
 library(dplyr)</code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiXG5BdHRhY2hpbmcgcGFja2FnZTog4oCYZHBseXLigJlcblxuVGhlIGZvbGxvd2luZyBvYmplY3RzIGFyZSBtYXNrZWQgZnJvbSDigJhwYWNrYWdlOnN0YXRz4oCZOlxuXG4gICAgZmlsdGVyLCBsYWdcblxuVGhlIGZvbGxvd2luZyBvYmplY3RzIGFyZSBtYXNrZWQgZnJvbSDigJhwYWNrYWdlOmJhc2XigJk6XG5cbiAgICBpbnRlcnNlY3QsIHNldGRpZmYsIHNldGVxdWFsLCB1bmlvblxuIn0= -->
 <pre><code>
-Attaching package: ‘dplyr’
+&lt;!-- rnb-source-end --&gt;
 
-The following objects are masked from ‘package:stats’:
 
-    filter, lag
+&lt;!-- rnb-output-end --&gt;
 
-The following objects are masked from ‘package:base’:
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG5BdHRhY2hpbmcgcGFja2FnZTog4oCYZHBseXLigJlcblxuVGhlIGZvbGxvd2luZyBvYmplY3RzIGFyZSBtYXNrZWQgZnJvbSDigJhwYWNrYWdlOnN0YXRz4oCZOlxuXG4gICAgZmlsdGVyLCBsYWdcblxuVGhlIGZvbGxvd2luZyBvYmplY3RzIGFyZSBtYXNrZWQgZnJvbSDigJhwYWNrYWdlOmJhc2XigJk6XG5cbiAgICBpbnRlcnNlY3QsIHNldGRpZmYsIHNldGVxdWFsLCB1bmlvblxuIn0= --&gt;
+</code></pre>
+<p>Attaching package: ‘dplyr’</p>
+<p>The following objects are masked from ‘package:stats’:</p>
+<pre><code>filter, lag</code></pre>
+<p>The following objects are masked from ‘package:base’:</p>
+<pre><code>intersect, setdiff, setequal, union</code></pre>
+<pre><code>
 
-    intersect, setdiff, setequal, union</code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxubGlicmFyeShnZ3Bsb3QyKVxubGlicmFyeShnZ2NvcnJwbG90KVxubGlicmFyeShncmlkRXh0cmEpXG5gYGAifQ== -->
-<pre class="r"><code>library(ggplot2)
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dWJHbGljbUZ5ZVNoblozQnNiM1F5S1Z4dWJHbGljbUZ5ZVNobloyTnZjbkp3Ykc5MEtWeHViR2xpY21GeWVTaG5jbWxrUlhoMGNtRXBYRzVnWUdCY2JtQmdZQ0o5IC0tPlxuXG5gYGByXG5gYGByXG5saWJyYXJ5KGdncGxvdDIpXG5saWJyYXJ5KGdnY29ycnBsb3QpXG5saWJyYXJ5KGdyaWRFeHRyYSlcbmBgYFxuYGBgXG5cbjwhLS0gcm5iLXNvdXJjZS1lbmQgLS0+XG4ifQ== --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxubGlicmFyeShnZ3Bsb3QyKVxubGlicmFyeShnZ2NvcnJwbG90KVxubGlicmFyeShncmlkRXh0cmEpXG5gYGBcbmBgYCJ9 --&gt;
+
+```r
+```r
+library(ggplot2)
 library(ggcorrplot)
 library(gridExtra)</code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiXG5BdHRhY2hpbmcgcGFja2FnZTog4oCYZ3JpZEV4dHJh4oCZXG5cblRoZSBmb2xsb3dpbmcgb2JqZWN0IGlzIG1hc2tlZCBmcm9tIOKAmHBhY2thZ2U6ZHBseXLigJk6XG5cbiAgICBjb21iaW5lXG4ifQ== -->
 <pre><code>
-Attaching package: ‘gridExtra’
+&lt;!-- rnb-source-end --&gt;
 
-The following object is masked from ‘package:dplyr’:
 
-    combine</code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxubGlicmFyeShkZXZ0b29scylcbmBgYCJ9 -->
-<pre class="r"><code>library(devtools)</code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiTG9hZGluZyByZXF1aXJlZCBwYWNrYWdlOiB1c2V0aGlzXG5SZWdpc3RlcmVkIFMzIG1ldGhvZCBvdmVyd3JpdHRlbiBieSAnaHRtbHdpZGdldHMnOlxuICBtZXRob2QgICAgICAgICAgIGZyb20gICAgICAgICBcbiAgcHJpbnQuaHRtbHdpZGdldCB0b29sczpyc3R1ZGlvXG4ifQ== -->
-<pre><code>Loading required package: usethis
-Registered S3 method overwritten by &#39;htmlwidgets&#39;:
-  method           from         
-  print.htmlwidget tools:rstudio</code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuI2luc3RhbGxfZ2l0aHViKFwiYmVuLWFybm9sZC93YXNoYlwiKVxubGlicmFyeSh0aWR5dmVyc2UpXG5gYGAifQ== -->
-<pre class="r"><code>#install_github(&quot;ben-arnold/washb&quot;)
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG5BdHRhY2hpbmcgcGFja2FnZTog4oCYZ3JpZEV4dHJh4oCZXG5cblRoZSBmb2xsb3dpbmcgb2JqZWN0IGlzIG1hc2tlZCBmcm9tIOKAmHBhY2thZ2U6ZHBseXLigJk6XG5cbiAgICBjb21iaW5lXG4ifQ== --&gt;
+</code></pre>
+<p>Attaching package: ‘gridExtra’</p>
+<p>The following object is masked from ‘package:dplyr’:</p>
+<pre><code>combine</code></pre>
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dWJHbGljbUZ5ZVNoa1pYWjBiMjlzY3lsY2JtQmdZRnh1WUdCZ0luMD0gLS0+XG5cbmBgYHJcbmBgYHJcbmxpYnJhcnkoZGV2dG9vbHMpXG5gYGBcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxubGlicmFyeShkZXZ0b29scylcbmBgYFxuYGBgIn0= --&gt;
+
+```r
+```r
+library(devtools)</code></pre>
+<pre><code>
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiTG9hZGluZyByZXF1aXJlZCBwYWNrYWdlOiB1c2V0aGlzXG5SZWdpc3RlcmVkIFMzIG1ldGhvZCBvdmVyd3JpdHRlbiBieSAnaHRtbHdpZGdldHMnOlxuICBtZXRob2QgICAgICAgICAgIGZyb20gICAgICAgICBcbiAgcHJpbnQuaHRtbHdpZGdldCB0b29sczpyc3R1ZGlvXG4ifQ== --&gt;
+</code></pre>
+<p>Loading required package: usethis Registered S3 method overwritten by
+‘htmlwidgets’: method from<br />
+print.htmlwidget tools:rstudio</p>
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dUkybHVjM1JoYkd4ZloybDBhSFZpS0Z4Y1ltVnVMV0Z5Ym05c1pDOTNZWE5vWWx4Y0tWeHViR2xpY21GeWVTaDBhV1I1ZG1WeWMyVXBYRzVnWUdCY2JtQmdZQ0o5IC0tPlxuXG5gYGByXG5gYGByXG4jaW5zdGFsbF9naXRodWIoXFxiZW4tYXJub2xkL3dhc2hiXFwpXG5saWJyYXJ5KHRpZHl2ZXJzZSlcbmBgYFxuYGBgXG5cbjwhLS0gcm5iLXNvdXJjZS1lbmQgLS0+XG4ifQ== --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxuI2luc3RhbGxfZ2l0aHViKFxcYmVuLWFybm9sZC93YXNoYlxcKVxubGlicmFyeSh0aWR5dmVyc2UpXG5gYGBcbmBgYCJ9 --&gt;
+
+```r
+```r
+#install_github(\ben-arnold/washb\)
 library(tidyverse)</code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-output-begin eyJkYXRhIjoi4pSA4pSAIEF0dGFjaGluZyBjb3JlIHRpZHl2ZXJzZSBwYWNrYWdlcyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAgdGlkeXZlcnNlIDIuMC4wIOKUgOKUgFxu4pyUIGZvcmNhdHMgICAxLjAuMCAgICAg4pyUIHN0cmluZ3IgICAxLjUuMFxu4pyUIGx1YnJpZGF0ZSAxLjkuMiAgICAg4pyUIHRpYmJsZSAgICAzLjIuMVxu4pyUIHB1cnJyICAgICAxLjAuMSAgICAg4pyUIHRpZHlyICAgICAxLjMuMFxu4pyUIHJlYWRyICAgICAyLjEuNCAgICAg4pSA4pSAIENvbmZsaWN0cyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAgdGlkeXZlcnNlX2NvbmZsaWN0cygpIOKUgOKUgFxu4pyWIGdyaWRFeHRyYTo6Y29tYmluZSgpIG1hc2tzIGRwbHlyOjpjb21iaW5lKClcbuKcliBkcGx5cjo6ZmlsdGVyKCkgICAgICBtYXNrcyBzdGF0czo6ZmlsdGVyKClcbuKcliBkcGx5cjo6bGFnKCkgICAgICAgICBtYXNrcyBzdGF0czo6bGFnKClcbuKEuSBVc2UgdGhlIFx1MDAxYl04OztodHRwOi8vY29uZmxpY3RlZC5yLWxpYi5vcmcvXHUwMDA3Y29uZmxpY3RlZCBwYWNrYWdlXHUwMDFiXTg7O1x1MDAwNyB0byBmb3JjZSBhbGwgY29uZmxpY3RzIHRvIGJlY29tZSBlcnJvcnNcbiJ9 -->
-<pre><code>── Attaching core tidyverse packages ───────────────────────────────────────────────────────────────────────── tidyverse 2.0.0 ──
-✔ forcats   1.0.0     ✔ stringr   1.5.0
-✔ lubridate 1.9.2     ✔ tibble    3.2.1
-✔ purrr     1.0.1     ✔ tidyr     1.3.0
-✔ readr     2.1.4     ── Conflicts ─────────────────────────────────────────────────────────────────────────────────────────── tidyverse_conflicts() ──
-✖ gridExtra::combine() masks dplyr::combine()
-✖ dplyr::filter()      masks stats::filter()
-✖ dplyr::lag()         masks stats::lag()
-ℹ Use the ]8;;http://conflicted.r-lib.org/conflicted package]8;; to force all conflicts to become errors</code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxubGlicmFyeShoYXZlbilcbmxpYnJhcnkod2FzaGIpXG5gYGAifQ== -->
-<pre class="r"><code>library(haven)
-library(washb)</code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiV2VsY29tZSB0byB0aGUgd2FzaGIgcGFja2FnZVxuVmVyc2lvbjogMC4yLjJcbkNyZWF0ZWQgb24gMjAxOC0xMS0wN1xuXG5UaGlzIHNvZnR3YXJlIHdhcyBkZXZlbG9wZWQgd2l0aCBmdW5kaW5nIGZyb20gdGhlXG5CaWxsICYgTWVsaW5kYSBHYXRlcyBGb3VuZGF0aW9uIChncmFudCBudW1iZXIgT1BQR0Q3NTkpLlxuXG5UaGUgcGFja2FnZSdzIHJlZmVyZW5jZSBtYW51YWwgYW5kIHZpZ25ldHRlIGFyZSBhbHNvIG9ubGluZTpcbmh0dHBzOi8vYmVuLWFybm9sZC5naXRodWIuaW8vd2FzaGJcbiJ9 -->
-<pre><code>Welcome to the washb package
-Version: 0.2.2
-Created on 2018-11-07
-
-This software was developed with funding from the
-Bill &amp; Melinda Gates Foundation (grant number OPPGD759).
-
-The package&#39;s reference manual and vignette are also online:
-https://ben-arnold.github.io/washb</code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxubGlicmFyeSh0bWxlKVxuYGBgIn0= -->
-<pre class="r"><code>library(tmle)</code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiTG9hZGluZyByZXF1aXJlZCBwYWNrYWdlOiBnbG1uZXRcbkxvYWRpbmcgcmVxdWlyZWQgcGFja2FnZTogTWF0cml4XG5cbkF0dGFjaGluZyBwYWNrYWdlOiDigJhNYXRyaXjigJlcblxuVGhlIGZvbGxvd2luZyBvYmplY3RzIGFyZSBtYXNrZWQgZnJvbSDigJhwYWNrYWdlOnRpZHly4oCZOlxuXG4gICAgZXhwYW5kLCBwYWNrLCB1bnBhY2tcblxuTG9hZGVkIGdsbW5ldCA0LjEtN1xuTG9hZGluZyByZXF1aXJlZCBwYWNrYWdlOiBTdXBlckxlYXJuZXJcbkxvYWRpbmcgcmVxdWlyZWQgcGFja2FnZTogbm5sc1xuTG9hZGluZyByZXF1aXJlZCBwYWNrYWdlOiBnYW1cbkxvYWRpbmcgcmVxdWlyZWQgcGFja2FnZTogc3BsaW5lc1xuTG9hZGluZyByZXF1aXJlZCBwYWNrYWdlOiBmb3JlYWNoXG5cbkF0dGFjaGluZyBwYWNrYWdlOiDigJhmb3JlYWNo4oCZXG5cblRoZSBmb2xsb3dpbmcgb2JqZWN0cyBhcmUgbWFza2VkIGZyb20g4oCYcGFja2FnZTpwdXJycuKAmTpcblxuICAgIGFjY3VtdWxhdGUsIHdoZW5cblxuTG9hZGVkIGdhbSAxLjIyLTJcblxuU3VwZXIgTGVhcm5lclxuVmVyc2lvbjogMi4wLTI4XG5QYWNrYWdlIGNyZWF0ZWQgb24gMjAyMS0wNS0wNFxuXG5XZWxjb21lIHRvIHRoZSB0bWxlIHBhY2thZ2UsIHZlcnNpb24gMS41LjAtMS4xXG5cbk1ham9yIGNoYW5nZXMgc2luY2UgdjEuMy54LiBVc2UgdG1sZU5ld3MoKSB0byBzZWUgZGV0YWlscyBvbiBjaGFuZ2VzIGFuZCBidWcgZml4ZXNcbiJ9 -->
-<pre><code>Loading required package: glmnet
-Loading required package: Matrix
-
-Attaching package: ‘Matrix’
-
-The following objects are masked from ‘package:tidyr’:
-
-    expand, pack, unpack
-
-Loaded glmnet 4.1-7
-Loading required package: SuperLearner
-Loading required package: nnls
-Loading required package: gam
-Loading required package: splines
-Loading required package: foreach
-
-Attaching package: ‘foreach’
-
-The following objects are masked from ‘package:purrr’:
-
-    accumulate, when
-
-Loaded gam 1.22-2
-
-Super Learner
-Version: 2.0-28
-Package created on 2021-05-04
-
-Welcome to the tmle package, version 1.5.0-1.1
-
-Major changes since v1.3.x. Use tmleNews() to see details on changes and bug fixes</code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxubGlicmFyeShmb3JlaWduKVxubGlicmFyeShkYXRhLnRhYmxlKVxuYGBgIn0= -->
-<pre class="r"><code>library(foreign)
-library(data.table)</code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiUmVnaXN0ZXJlZCBTMyBtZXRob2Qgb3ZlcndyaXR0ZW4gYnkgJ2RhdGEudGFibGUnOlxuICBtZXRob2QgICAgICAgICAgIGZyb21cbiAgcHJpbnQuZGF0YS50YWJsZSAgICAgXG5kYXRhLnRhYmxlIDEuMTQuOCB1c2luZyAxIHRocmVhZHMgKHNlZSA/Z2V0RFR0aHJlYWRzKS4gIExhdGVzdCBuZXdzOiByLWRhdGF0YWJsZS5jb21cbioqKioqKioqKipcblRoaXMgaW5zdGFsbGF0aW9uIG9mIGRhdGEudGFibGUgaGFzIG5vdCBkZXRlY3RlZCBPcGVuTVAgc3VwcG9ydC4gSXQgc2hvdWxkIHN0aWxsIHdvcmsgYnV0IGluIHNpbmdsZS10aHJlYWRlZCBtb2RlLlxuVGhpcyBpcyBhIE1hYy4gUGxlYXNlIHJlYWQgaHR0cHM6Ly9tYWMuci1wcm9qZWN0Lm9yZy9vcGVubXAvLiBQbGVhc2UgZW5nYWdlIHdpdGggQXBwbGUgYW5kIGFzayB0aGVtIGZvciBzdXBwb3J0LiBDaGVjayByLWRhdGF0YWJsZS5jb20gZm9yIHVwZGF0ZXMsIGFuZCBvdXIgTWFjIGluc3RydWN0aW9ucyBoZXJlOiBodHRwczovL2dpdGh1Yi5jb20vUmRhdGF0YWJsZS9kYXRhLnRhYmxlL3dpa2kvSW5zdGFsbGF0aW9uLiBBZnRlciBzZXZlcmFsIHllYXJzIG9mIG1hbnkgcmVwb3J0cyBvZiBpbnN0YWxsYXRpb24gcHJvYmxlbXMgb24gTWFjLCBpdCdzIHRpbWUgdG8gZ2luZ2VybHkgcG9pbnQgb3V0IHRoYXQgdGhlcmUgaGF2ZSBiZWVuIG5vIHNpbWlsYXIgcHJvYmxlbXMgb24gV2luZG93cyBvciBMaW51eC5cbioqKioqKioqKipcblxuQXR0YWNoaW5nIHBhY2thZ2U6IOKAmGRhdGEudGFibGXigJlcblxuVGhlIGZvbGxvd2luZyBvYmplY3RzIGFyZSBtYXNrZWQgZnJvbSDigJhwYWNrYWdlOmx1YnJpZGF0ZeKAmTpcblxuICAgIGhvdXIsIGlzb3dlZWssIG1kYXksIG1pbnV0ZSwgbW9udGgsIHF1YXJ0ZXIsIHNlY29uZCwgd2RheSwgd2VlaywgeWRheSwgeWVhclxuXG5UaGUgZm9sbG93aW5nIG9iamVjdCBpcyBtYXNrZWQgZnJvbSDigJhwYWNrYWdlOnB1cnJy4oCZOlxuXG4gICAgdHJhbnNwb3NlXG5cblRoZSBmb2xsb3dpbmcgb2JqZWN0cyBhcmUgbWFza2VkIGZyb20g4oCYcGFja2FnZTpkcGx5cuKAmTpcblxuICAgIGJldHdlZW4sIGZpcnN0LCBsYXN0XG4ifQ== -->
-<pre><code>Registered S3 method overwritten by &#39;data.table&#39;:
-  method           from
-  print.data.table     
-data.table 1.14.8 using 1 threads (see ?getDTthreads).  Latest news: r-datatable.com
-**********
-This installation of data.table has not detected OpenMP support. It should still work but in single-threaded mode.
-This is a Mac. Please read https://mac.r-project.org/openmp/. Please engage with Apple and ask them for support. Check r-datatable.com for updates, and our Mac instructions here: https://github.com/Rdatatable/data.table/wiki/Installation. After several years of many reports of installation problems on Mac, it&#39;s time to gingerly point out that there have been no similar problems on Windows or Linux.
-**********
-
-Attaching package: ‘data.table’
-
-The following objects are masked from ‘package:lubridate’:
-
-    hour, isoweek, mday, minute, month, quarter, second, wday, week, yday, year
-
-The following object is masked from ‘package:purrr’:
-
-    transpose
-
-The following objects are masked from ‘package:dplyr’:
-
-    between, first, last</code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxubGlicmFyeShkZXZ0b29scylcbmxpYnJhcnkoa2FibGVFeHRyYSlcbmBgYCJ9 -->
-<pre class="r"><code>library(devtools)
-library(kableExtra)</code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiXG5BdHRhY2hpbmcgcGFja2FnZTog4oCYa2FibGVFeHRyYeKAmVxuXG5UaGUgZm9sbG93aW5nIG9iamVjdCBpcyBtYXNrZWQgZnJvbSDigJhwYWNrYWdlOmRwbHly4oCZOlxuXG4gICAgZ3JvdXBfcm93c1xuIn0= -->
 <pre><code>
-Attaching package: ‘kableExtra’
+&lt;!-- rnb-source-end --&gt;
 
-The following object is masked from ‘package:dplyr’:
 
-    group_rows</code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxubGlicmFyeShoZXJlKVxuYGBgIn0= -->
-<pre class="r"><code>library(here)</code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiaGVyZSgpIHN0YXJ0cyBhdCAvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWRcbiJ9 -->
-<pre><code>here() starts at /Users/xianshengyan/pregnancy-eed</code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxubGlicmFyeShib3hyKVxubGlicmFyeShoZXJlKVxuXG5zb3VyY2UoXCJ0YWJsZS1mdW5jdGlvbnMuUlwiKVxuYGBgIn0= -->
-<pre class="r"><code>library(boxr)
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoi4pSA4pSAIEF0dGFjaGluZyBjb3JlIHRpZHl2ZXJzZSBwYWNrYWdlcyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAgdGlkeXZlcnNlIDIuMC4wIOKUgOKUgFxu4pyUIGZvcmNhdHMgICAxLjAuMCAgICAg4pyUIHN0cmluZ3IgICAxLjUuMFxu4pyUIGx1YnJpZGF0ZSAxLjkuMiAgICAg4pyUIHRpYmJsZSAgICAzLjIuMVxu4pyUIHB1cnJyICAgICAxLjAuMSAgICAg4pyUIHRpZHlyICAgICAxLjMuMFxu4pyUIHJlYWRyICAgICAyLjEuNCAgICAg4pSA4pSAIENvbmZsaWN0cyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAgdGlkeXZlcnNlX2NvbmZsaWN0cygpIOKUgOKUgFxu4pyWIGdyaWRFeHRyYTo6Y29tYmluZSgpIG1hc2tzIGRwbHlyOjpjb21iaW5lKClcbuKcliBkcGx5cjo6ZmlsdGVyKCkgICAgICBtYXNrcyBzdGF0czo6ZmlsdGVyKClcbuKcliBkcGx5cjo6bGFnKCkgICAgICAgICBtYXNrcyBzdGF0czo6bGFnKClcbuKEuSBVc2UgdGhlIFx1MDAxYl04OztodHRwOi8vY29uZmxpY3RlZC5yLWxpYi5vcmcvXHUwMDA3Y29uZmxpY3RlZCBwYWNrYWdlXHUwMDFiXTg7O1x1MDAwNyB0byBmb3JjZSBhbGwgY29uZmxpY3RzIHRvIGJlY29tZSBlcnJvcnNcbiJ9 --&gt;
+</code></pre>
+<p>── Attaching core tidyverse packages
+─────────────────────────────────────────────────────────────────────────
+tidyverse 2.0.0 ── ✔ forcats 1.0.0 ✔ stringr 1.5.0 ✔ lubridate 1.9.2 ✔
+tibble 3.2.1 ✔ purrr 1.0.1 ✔ tidyr 1.3.0 ✔ readr 2.1.4 ── Conflicts
+───────────────────────────────────────────────────────────────────────────────────────────
+tidyverse_conflicts() ── ✖ gridExtra::combine() masks dplyr::combine() ✖
+dplyr::filter() masks stats::filter() ✖ dplyr::lag() masks stats::lag()
+ℹ Use the ]8;;<a href="http://conflicted.r-lib.org/conflicted" class="uri">http://conflicted.r-lib.org/conflicted</a> package]8;; to
+force all conflicts to become errors</p>
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dWJHbGljbUZ5ZVNob1lYWmxiaWxjYm14cFluSmhjbmtvZDJGemFHSXBYRzVnWUdCY2JtQmdZQ0o5IC0tPlxuXG5gYGByXG5gYGByXG5saWJyYXJ5KGhhdmVuKVxubGlicmFyeSh3YXNoYilcbmBgYFxuYGBgXG5cbjwhLS0gcm5iLXNvdXJjZS1lbmQgLS0+XG4ifQ== --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxubGlicmFyeShoYXZlbilcbmxpYnJhcnkod2FzaGIpXG5gYGBcbmBgYCJ9 --&gt;
+
+```r
+```r
+library(haven)
+library(washb)</code></pre>
+<pre><code>
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiV2VsY29tZSB0byB0aGUgd2FzaGIgcGFja2FnZVxuVmVyc2lvbjogMC4yLjJcbkNyZWF0ZWQgb24gMjAxOC0xMS0wN1xuXG5UaGlzIHNvZnR3YXJlIHdhcyBkZXZlbG9wZWQgd2l0aCBmdW5kaW5nIGZyb20gdGhlXG5CaWxsICYgTWVsaW5kYSBHYXRlcyBGb3VuZGF0aW9uIChncmFudCBudW1iZXIgT1BQR0Q3NTkpLlxuXG5UaGUgcGFja2FnZSdzIHJlZmVyZW5jZSBtYW51YWwgYW5kIHZpZ25ldHRlIGFyZSBhbHNvIG9ubGluZTpcbmh0dHBzOi8vYmVuLWFybm9sZC5naXRodWIuaW8vd2FzaGJcbiJ9 --&gt;
+</code></pre>
+<p>Welcome to the washb package Version: 0.2.2 Created on 2018-11-07</p>
+<p>This software was developed with funding from the Bill &amp; Melinda
+Gates Foundation (grant number OPPGD759).</p>
+<p>The package’s reference manual and vignette are also online: <a href="https://ben-arnold.github.io/washb" class="uri">https://ben-arnold.github.io/washb</a></p>
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dWJHbGljbUZ5ZVNoMGJXeGxLVnh1WUdCZ1hHNWdZR0FpZlE9PSAtLT5cblxuYGBgclxuYGBgclxubGlicmFyeSh0bWxlKVxuYGBgXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxubGlicmFyeSh0bWxlKVxuYGBgXG5gYGAifQ== --&gt;
+
+```r
+```r
+library(tmle)</code></pre>
+<pre><code>
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiTG9hZGluZyByZXF1aXJlZCBwYWNrYWdlOiBnbG1uZXRcbkxvYWRpbmcgcmVxdWlyZWQgcGFja2FnZTogTWF0cml4XG5cbkF0dGFjaGluZyBwYWNrYWdlOiDigJhNYXRyaXjigJlcblxuVGhlIGZvbGxvd2luZyBvYmplY3RzIGFyZSBtYXNrZWQgZnJvbSDigJhwYWNrYWdlOnRpZHly4oCZOlxuXG4gICAgZXhwYW5kLCBwYWNrLCB1bnBhY2tcblxuTG9hZGVkIGdsbW5ldCA0LjEtN1xuTG9hZGluZyByZXF1aXJlZCBwYWNrYWdlOiBTdXBlckxlYXJuZXJcbkxvYWRpbmcgcmVxdWlyZWQgcGFja2FnZTogbm5sc1xuTG9hZGluZyByZXF1aXJlZCBwYWNrYWdlOiBnYW1cbkxvYWRpbmcgcmVxdWlyZWQgcGFja2FnZTogc3BsaW5lc1xuTG9hZGluZyByZXF1aXJlZCBwYWNrYWdlOiBmb3JlYWNoXG5cbkF0dGFjaGluZyBwYWNrYWdlOiDigJhmb3JlYWNo4oCZXG5cblRoZSBmb2xsb3dpbmcgb2JqZWN0cyBhcmUgbWFza2VkIGZyb20g4oCYcGFja2FnZTpwdXJycuKAmTpcblxuICAgIGFjY3VtdWxhdGUsIHdoZW5cblxuTG9hZGVkIGdhbSAxLjIyLTJcblxuU3VwZXIgTGVhcm5lclxuVmVyc2lvbjogMi4wLTI4XG5QYWNrYWdlIGNyZWF0ZWQgb24gMjAyMS0wNS0wNFxuXG5XZWxjb21lIHRvIHRoZSB0bWxlIHBhY2thZ2UsIHZlcnNpb24gMS41LjAtMS4xXG5cbk1ham9yIGNoYW5nZXMgc2luY2UgdjEuMy54LiBVc2UgdG1sZU5ld3MoKSB0byBzZWUgZGV0YWlscyBvbiBjaGFuZ2VzIGFuZCBidWcgZml4ZXNcbiJ9 --&gt;
+</code></pre>
+<p>Loading required package: glmnet Loading required package: Matrix</p>
+<p>Attaching package: ‘Matrix’</p>
+<p>The following objects are masked from ‘package:tidyr’:</p>
+<pre><code>expand, pack, unpack</code></pre>
+<p>Loaded glmnet 4.1-7 Loading required package: SuperLearner Loading
+required package: nnls Loading required package: gam Loading required
+package: splines Loading required package: foreach</p>
+<p>Attaching package: ‘foreach’</p>
+<p>The following objects are masked from ‘package:purrr’:</p>
+<pre><code>accumulate, when</code></pre>
+<p>Loaded gam 1.22-2</p>
+<p>Super Learner Version: 2.0-28 Package created on 2021-05-04</p>
+<p>Welcome to the tmle package, version 1.5.0-1.1</p>
+<p>Major changes since v1.3.x. Use tmleNews() to see details on changes
+and bug fixes</p>
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dWJHbGljbUZ5ZVNobWIzSmxhV2R1S1Z4dWJHbGljbUZ5ZVNoa1lYUmhMblJoWW14bEtWeHVZR0JnWEc1Z1lHQWlmUT09IC0tPlxuXG5gYGByXG5gYGByXG5saWJyYXJ5KGZvcmVpZ24pXG5saWJyYXJ5KGRhdGEudGFibGUpXG5gYGBcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxubGlicmFyeShmb3JlaWduKVxubGlicmFyeShkYXRhLnRhYmxlKVxuYGBgXG5gYGAifQ== --&gt;
+
+```r
+```r
+library(foreign)
+library(data.table)</code></pre>
+<pre><code>
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiUmVnaXN0ZXJlZCBTMyBtZXRob2Qgb3ZlcndyaXR0ZW4gYnkgJ2RhdGEudGFibGUnOlxuICBtZXRob2QgICAgICAgICAgIGZyb21cbiAgcHJpbnQuZGF0YS50YWJsZSAgICAgXG5kYXRhLnRhYmxlIDEuMTQuOCB1c2luZyAxIHRocmVhZHMgKHNlZSA/Z2V0RFR0aHJlYWRzKS4gIExhdGVzdCBuZXdzOiByLWRhdGF0YWJsZS5jb21cbioqKioqKioqKipcblRoaXMgaW5zdGFsbGF0aW9uIG9mIGRhdGEudGFibGUgaGFzIG5vdCBkZXRlY3RlZCBPcGVuTVAgc3VwcG9ydC4gSXQgc2hvdWxkIHN0aWxsIHdvcmsgYnV0IGluIHNpbmdsZS10aHJlYWRlZCBtb2RlLlxuVGhpcyBpcyBhIE1hYy4gUGxlYXNlIHJlYWQgaHR0cHM6Ly9tYWMuci1wcm9qZWN0Lm9yZy9vcGVubXAvLiBQbGVhc2UgZW5nYWdlIHdpdGggQXBwbGUgYW5kIGFzayB0aGVtIGZvciBzdXBwb3J0LiBDaGVjayByLWRhdGF0YWJsZS5jb20gZm9yIHVwZGF0ZXMsIGFuZCBvdXIgTWFjIGluc3RydWN0aW9ucyBoZXJlOiBodHRwczovL2dpdGh1Yi5jb20vUmRhdGF0YWJsZS9kYXRhLnRhYmxlL3dpa2kvSW5zdGFsbGF0aW9uLiBBZnRlciBzZXZlcmFsIHllYXJzIG9mIG1hbnkgcmVwb3J0cyBvZiBpbnN0YWxsYXRpb24gcHJvYmxlbXMgb24gTWFjLCBpdCdzIHRpbWUgdG8gZ2luZ2VybHkgcG9pbnQgb3V0IHRoYXQgdGhlcmUgaGF2ZSBiZWVuIG5vIHNpbWlsYXIgcHJvYmxlbXMgb24gV2luZG93cyBvciBMaW51eC5cbioqKioqKioqKipcblxuQXR0YWNoaW5nIHBhY2thZ2U6IOKAmGRhdGEudGFibGXigJlcblxuVGhlIGZvbGxvd2luZyBvYmplY3RzIGFyZSBtYXNrZWQgZnJvbSDigJhwYWNrYWdlOmx1YnJpZGF0ZeKAmTpcblxuICAgIGhvdXIsIGlzb3dlZWssIG1kYXksIG1pbnV0ZSwgbW9udGgsIHF1YXJ0ZXIsIHNlY29uZCwgd2RheSwgd2VlaywgeWRheSwgeWVhclxuXG5UaGUgZm9sbG93aW5nIG9iamVjdCBpcyBtYXNrZWQgZnJvbSDigJhwYWNrYWdlOnB1cnJy4oCZOlxuXG4gICAgdHJhbnNwb3NlXG5cblRoZSBmb2xsb3dpbmcgb2JqZWN0cyBhcmUgbWFza2VkIGZyb20g4oCYcGFja2FnZTpkcGx5cuKAmTpcblxuICAgIGJldHdlZW4sIGZpcnN0LCBsYXN0XG4ifQ== --&gt;
+</code></pre>
+<p>Registered S3 method overwritten by ‘data.table’: method from
+print.data.table<br />
+data.table 1.14.8 using 1 threads (see ?getDTthreads). Latest news:
+r-datatable.com ********** This installation of data.table has not
+detected OpenMP support. It should still work but in single-threaded
+mode. This is a Mac. Please read <a href="https://mac.r-project.org/openmp/" class="uri">https://mac.r-project.org/openmp/</a>. Please engage with
+Apple and ask them for support. Check r-datatable.com for updates, and
+our Mac instructions here: <a href="https://github.com/Rdatatable/data.table/wiki/Installation" class="uri">https://github.com/Rdatatable/data.table/wiki/Installation</a>.
+After several years of many reports of installation problems on Mac,
+it’s time to gingerly point out that there have been no similar problems
+on Windows or Linux. **********</p>
+<p>Attaching package: ‘data.table’</p>
+<p>The following objects are masked from ‘package:lubridate’:</p>
+<pre><code>hour, isoweek, mday, minute, month, quarter, second, wday, week, yday, year</code></pre>
+<p>The following object is masked from ‘package:purrr’:</p>
+<pre><code>transpose</code></pre>
+<p>The following objects are masked from ‘package:dplyr’:</p>
+<pre><code>between, first, last</code></pre>
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dWJHbGljbUZ5ZVNoa1pYWjBiMjlzY3lsY2JteHBZbkpoY25rb2EyRmliR1ZGZUhSeVlTbGNibUJnWUZ4dVlHQmdJbjA9IC0tPlxuXG5gYGByXG5gYGByXG5saWJyYXJ5KGRldnRvb2xzKVxubGlicmFyeShrYWJsZUV4dHJhKVxuYGBgXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxubGlicmFyeShkZXZ0b29scylcbmxpYnJhcnkoa2FibGVFeHRyYSlcbmBgYFxuYGBgIn0= --&gt;
+
+```r
+```r
+library(devtools)
+library(kableExtra)</code></pre>
+<pre><code>
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG5BdHRhY2hpbmcgcGFja2FnZTog4oCYa2FibGVFeHRyYeKAmVxuXG5UaGUgZm9sbG93aW5nIG9iamVjdCBpcyBtYXNrZWQgZnJvbSDigJhwYWNrYWdlOmRwbHly4oCZOlxuXG4gICAgZ3JvdXBfcm93c1xuIn0= --&gt;
+</code></pre>
+<p>Attaching package: ‘kableExtra’</p>
+<p>The following object is masked from ‘package:dplyr’:</p>
+<pre><code>group_rows</code></pre>
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dWJHbGljbUZ5ZVNob1pYSmxLVnh1WUdCZ1hHNWdZR0FpZlE9PSAtLT5cblxuYGBgclxuYGBgclxubGlicmFyeShoZXJlKVxuYGBgXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxubGlicmFyeShoZXJlKVxuYGBgXG5gYGAifQ== --&gt;
+
+```r
+```r
+library(here)</code></pre>
+<pre><code>
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiaGVyZSgpIHN0YXJ0cyBhdCAvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWRcbiJ9 --&gt;
+</code></pre>
+<p>here() starts at /Users/xianshengyan/pregnancy-eed</p>
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dWJHbGljbUZ5ZVNoaWIzaHlLVnh1YkdsaWNtRnllU2hvWlhKbEtWeHVYRzV6YjNWeVkyVW9YRngwWVdKc1pTMW1kVzVqZEdsdmJuTXVVbHhjS1Z4dVlHQmdYRzVnWUdBaWZRPT0gLS0+XG5cbmBgYHJcbmBgYHJcbmxpYnJhcnkoYm94cilcbmxpYnJhcnkoaGVyZSlcblxuc291cmNlKFxcdGFibGUtZnVuY3Rpb25zLlJcXClcbmBgYFxuYGBgXG5cbjwhLS0gcm5iLXNvdXJjZS1lbmQgLS0+XG4ifQ== --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxubGlicmFyeShib3hyKVxubGlicmFyeShoZXJlKVxuXG5zb3VyY2UoXFx0YWJsZS1mdW5jdGlvbnMuUlxcKVxuYGBgXG5gYGAifQ== --&gt;
+
+```r
+```r
+library(boxr)
 library(here)
 
-source(&quot;table-functions.R&quot;)</code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiV2FybmluZzogcGFja2FnZSDigJhmbGV4dGFibGXigJkgd2FzIGJ1aWx0IHVuZGVyIFIgdmVyc2lvbiA0LjMuMlxuQXR0YWNoaW5nIHBhY2thZ2U6IOKAmGZsZXh0YWJsZeKAmVxuXG5UaGUgZm9sbG93aW5nIG9iamVjdHMgYXJlIG1hc2tlZCBmcm9tIOKAmHBhY2thZ2U6a2FibGVFeHRyYeKAmTpcblxuICAgIGFzX2ltYWdlLCBmb290bm90ZVxuXG5UaGUgZm9sbG93aW5nIG9iamVjdCBpcyBtYXNrZWQgZnJvbSDigJhwYWNrYWdlOnB1cnJy4oCZOlxuXG4gICAgY29tcG9zZVxuXG5XYXJuaW5nOiBwYWNrYWdlIOKAmG9mZmljZXLigJkgd2FzIGJ1aWx0IHVuZGVyIFIgdmVyc2lvbiA0LjMuMlxuIn0= -->
-<pre><code>Warning: package ‘flextable’ was built under R version 4.3.2
-Attaching package: ‘flextable’
+source(\table-functions.R\)</code></pre>
+<pre><code>
+&lt;!-- rnb-source-end --&gt;
 
-The following objects are masked from ‘package:kableExtra’:
 
-    as_image, footnote
+&lt;!-- rnb-output-end --&gt;
 
-The following object is masked from ‘package:purrr’:
+&lt;!-- rnb-output-begin eyJkYXRhIjoiV2FybmluZzogcGFja2FnZSDigJhmbGV4dGFibGXigJkgd2FzIGJ1aWx0IHVuZGVyIFIgdmVyc2lvbiA0LjMuMlxuQXR0YWNoaW5nIHBhY2thZ2U6IOKAmGZsZXh0YWJsZeKAmVxuXG5UaGUgZm9sbG93aW5nIG9iamVjdHMgYXJlIG1hc2tlZCBmcm9tIOKAmHBhY2thZ2U6a2FibGVFeHRyYeKAmTpcblxuICAgIGFzX2ltYWdlLCBmb290bm90ZVxuXG5UaGUgZm9sbG93aW5nIG9iamVjdCBpcyBtYXNrZWQgZnJvbSDigJhwYWNrYWdlOnB1cnJy4oCZOlxuXG4gICAgY29tcG9zZVxuXG5XYXJuaW5nOiBwYWNrYWdlIOKAmG9mZmljZXLigJkgd2FzIGJ1aWx0IHVuZGVyIFIgdmVyc2lvbiA0LjMuMlxuIn0= --&gt;
+</code></pre>
+<p>Warning: package ‘flextable’ was built under R version 4.3.2
+Attaching package: ‘flextable’</p>
+<p>The following objects are masked from ‘package:kableExtra’:</p>
+<pre><code>as_image, footnote</code></pre>
+<p>The following object is masked from ‘package:purrr’:</p>
+<pre><code>compose</code></pre>
+<p>Warning: package ‘officer’ was built under R version 4.3.2</p>
+<pre><code>
 
-    compose
 
-Warning: package ‘officer’ was built under R version 4.3.2</code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-chunk-end -->
-<!-- rnb-text-begin -->
-<!-- rnb-text-end -->
-<!-- rnb-chunk-begin -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuSDEgPC0gcmVhZFJEUygnL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3Jlc3VsdHMvdW5hZGp1c3RlZC9IMV9CSF9yZXMuUkRTJylcbkgzIDwtIHJlYWRSRFMoJy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC9yZXN1bHRzL3VuYWRqdXN0ZWQvSDNfQkhfcmVzLlJEUycpXG5IMWFkaiA8LSByZWFkUkRTKCcvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvcmVzdWx0cy9hZGp1c3RlZC9IMV9CSF9hZGpfcmVzLlJEUycpXG5IM2FkaiA8LSByZWFkUkRTKCcvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvcmVzdWx0cy9hZGp1c3RlZC9IM19CSF9hZGpfcmVzLlJEUycpXG5cbmZ1bGxfcmVzIDwtIHJiaW5kKEgxLCBIMylcbmZ1bGxfYWRqX3JlcyA8LSByYmluZChIMWFkaiwgSDNhZGopXG5gYGAifQ== -->
-<pre class="r"><code>H1 &lt;- readRDS(&#39;/Users/xianshengyan/pregnancy-eed/results/unadjusted/H1_BH_res.RDS&#39;)
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-chunk-end --&gt;
+
+
+&lt;!-- rnb-text-begin --&gt;
+
+
+
+&lt;!-- rnb-text-end --&gt;
+
+
+&lt;!-- rnb-chunk-begin --&gt;
+
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dVNERWdQQzBnY21WaFpGSkVVeWduTDFWelpYSnpMM2hwWVc1emFHVnVaM2xoYmk5d2NtVm5ibUZ1WTNrdFpXVmtMM0psYzNWc2RITXZkVzVoWkdwMWMzUmxaQzlJTVY5Q1NGOXlaWE11VWtSVEp5bGNia2d6SUR3dElISmxZV1JTUkZNb0p5OVZjMlZ5Y3k5NGFXRnVjMmhsYm1kNVlXNHZjSEpsWjI1aGJtTjVMV1ZsWkM5eVpYTjFiSFJ6TDNWdVlXUnFkWE4wWldRdlNETmZRa2hmY21WekxsSkVVeWNwWEc1SU1XRmthaUE4TFNCeVpXRmtVa1JUS0NjdlZYTmxjbk12ZUdsaGJuTm9aVzVuZVdGdUwzQnlaV2R1WVc1amVTMWxaV1F2Y21WemRXeDBjeTloWkdwMWMzUmxaQzlJTVY5Q1NGOWhaR3BmY21WekxsSkVVeWNwWEc1SU0yRmthaUE4TFNCeVpXRmtVa1JUS0NjdlZYTmxjbk12ZUdsaGJuTm9aVzVuZVdGdUwzQnlaV2R1WVc1amVTMWxaV1F2Y21WemRXeDBjeTloWkdwMWMzUmxaQzlJTTE5Q1NGOWhaR3BmY21WekxsSkVVeWNwWEc1Y2JtWjFiR3hmY21WeklEd3RJSEppYVc1a0tFZ3hMQ0JJTXlsY2JtWjFiR3hmWVdScVgzSmxjeUE4TFNCeVltbHVaQ2hJTVdGa2Fpd2dTRE5oWkdvcFhHNWdZR0JjYm1CZ1lDSjkgLS0+XG5cbmBgYHJcbmBgYHJcbkgxIDwtIHJlYWRSRFMoJy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC9yZXN1bHRzL3VuYWRqdXN0ZWQvSDFfQkhfcmVzLlJEUycpXG5IMyA8LSByZWFkUkRTKCcvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvcmVzdWx0cy91bmFkanVzdGVkL0gzX0JIX3Jlcy5SRFMnKVxuSDFhZGogPC0gcmVhZFJEUygnL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3Jlc3VsdHMvYWRqdXN0ZWQvSDFfQkhfYWRqX3Jlcy5SRFMnKVxuSDNhZGogPC0gcmVhZFJEUygnL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3Jlc3VsdHMvYWRqdXN0ZWQvSDNfQkhfYWRqX3Jlcy5SRFMnKVxuXG5mdWxsX3JlcyA8LSByYmluZChIMSwgSDMpXG5mdWxsX2Fkal9yZXMgPC0gcmJpbmQoSDFhZGosIEgzYWRqKVxuYGBgXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxuSDEgPC0gcmVhZFJEUygnL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3Jlc3VsdHMvdW5hZGp1c3RlZC9IMV9CSF9yZXMuUkRTJylcbkgzIDwtIHJlYWRSRFMoJy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC9yZXN1bHRzL3VuYWRqdXN0ZWQvSDNfQkhfcmVzLlJEUycpXG5IMWFkaiA8LSByZWFkUkRTKCcvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvcmVzdWx0cy9hZGp1c3RlZC9IMV9CSF9hZGpfcmVzLlJEUycpXG5IM2FkaiA8LSByZWFkUkRTKCcvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvcmVzdWx0cy9hZGp1c3RlZC9IM19CSF9hZGpfcmVzLlJEUycpXG5cbmZ1bGxfcmVzIDwtIHJiaW5kKEgxLCBIMylcbmZ1bGxfYWRqX3JlcyA8LSByYmluZChIMWFkaiwgSDNhZGopXG5gYGBcbmBgYCJ9 --&gt;
+
+```r
+```r
+H1 &lt;- readRDS(&#39;/Users/xianshengyan/pregnancy-eed/results/unadjusted/H1_BH_res.RDS&#39;)
 H3 &lt;- readRDS(&#39;/Users/xianshengyan/pregnancy-eed/results/unadjusted/H3_BH_res.RDS&#39;)
 H1adj &lt;- readRDS(&#39;/Users/xianshengyan/pregnancy-eed/results/adjusted/H1_BH_adj_res.RDS&#39;)
 H3adj &lt;- readRDS(&#39;/Users/xianshengyan/pregnancy-eed/results/adjusted/H3_BH_adj_res.RDS&#39;)
 
 full_res &lt;- rbind(H1, H3)
 full_adj_res &lt;- rbind(H1adj, H3adj)</code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-chunk-end -->
-<!-- rnb-text-begin -->
-<!-- rnb-text-end -->
-<!-- rnb-chunk-begin -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuIyMjIyBUYWJsZSAxIFJlc3VsdHMgIyMjI1xuIyMjIG5hbWU6IHN0cmluZyBuYW1lIG9mIGdyb3VwIG9mIGV4cG9zdXJlc1xuICAjIyMgZXhwb192YXI6IHZlY3RvciBvZiBzdHJpbmcgZXhwb3N1cmVzIHRvIGluY2x1ZGUgaW4gdGFibGVcbiAgIyMjIG91dF92YXI6IHZlY3RvciBvZiBzdHJpbmcgb3V0Y29tZXMgdG8gaW5jbHVkZSBpbiB0YWJsZVxuICAjIyMgZXhwb3N1cmU6IHZlY3RvciBvZiBzdHJpbmcgZXhwb3N1cmUgdmFyaWFibGUgbmFtZXNcbiAgIyMjIG91dGNvbWU6IHZlY3RvciBvZiBzdHJpbmcgb3V0Y29tZSB2YXJpYWJsZSBuYW1lc1xuICAjIyMgcmVzdWx0czogZGF0YSBmcmFtZSB3aXRoIHVuYWRqdXN0ZWQgcmVzdWx0c1xuICAjIyMgcmVzdWx0c19hZGo6IGRhdGEgZnJhbWUgd2l0aCBhZGp1c3RlZCByZXN1bHRzXG4gICMjIyBhZGpfb25seTogVCBvciBGIGlmIFQgd2lsbCBwcm9kdWNlIHRhYmxlIHdpdGggb25seSB0aGUgYWRqdXN0ZWQgcmVzdWx0cywgb3RoZXJ3aXNlIHdpbGwgZGlzcGxheSBhbGwgcmVzdWx0cyB0b2dldGhlclxuICBcbiAgIyMjIHRoaXMgZnVuY3Rpb24gcHJvZHVjZXMgYSB0YWJsZSB0aGF0IGNhbiBiZSBzYXZlZCBhcyBhIGNzdlxuXG5leHBvc3VyZSA8LSBjKFwibG5fcHJlZ19jb3J0XCIpIFxub3V0Y29tZSA8LSBjKFwibG5fTF9jb25jX3QxXCIsIFwibG5fTV9jb25jX3QxXCIsIFwibG5fbXBvMVwiLCBcImxuX2FhdDFcIiwgXCJsbl9uZW8xXCIsIFwibG5fTF9jb25jX3QyXCIsIFwibG5fTV9jb25jX3QyXCIsIFwibG5fbXBvMlwiLCBcImxuX2FhdDJcIiwgXCJsbl9uZW8yXCIsIFwibG5fcmVnMlwiLCBcImxuX0xfY29uY190M1wiLCBcImxuX01fY29uY190M1wiLFwibG5fbXBvM1wiLCBcImxuX2FhdDNcIiwgXCJsbl9uZW8zXCIpXG4gXG5leHBvX3ZhciA8LSBjKFwiTG4gQ29ydGlzb2wgKHVnL2RMKVwiKSBcbiBcbm91dF92YXIgPC0gYyhcIkxuIExhY3R1bG9zZSBBZ2UgMyBtb250aHMgKG1tb2wvTClcIiwgXCJMbiBNYW5uaXRvbCBBZ2UgMyBtb250aHMgKG1tb2wvTClcIiwgXCJMbiBNUE8gQWdlIDMgbW9udGhzIChuZy9tTClcIiwgXCJMbiBBQVQgQWdlIDMgbW9udGhzKG1nL2cpXCIsIFwiTG4gTkVPIEFnZSAzIG1vbnRocyAobm1vbC9MKVwiLCBcIkxuIExhY3R1bG9zZSBBZ2UgMTQgbW9udGhzIChtbW9sL0wpXCIsIFwiTG4gTWFubml0b2wgQWdlIDE0IG1vbnRocyAobW1vbC9MKVwiLCBcIkxuIE1QTyBBZ2UgMTQgbW9udGhzIChuZy9tTClcIiwgXCJMbiBBQVQgQWdlIDE0IG1vbnRocyhtZy9nKVwiLCBcIkxuIE5FTyBBZ2UgMTQgbW9udGhzIChubW9sL0wpXCIsIFwiTG4gUkVHMc6yIEFnZSAxNCBtb250aHMgKMK1Zy9tTClcIiwgXCJMbiBMYWN0dWxvc2UgMjggbW9udGhzIChtbW9sL0wpXCIsIFwiTG4gTWFubml0b2wgQWdlIDI4IG1vbnRocyAobW1vbC9MKVwiLCBcIkxuIE1QTyBBZ2UgMjggbW9udGhzIChuZy9tTClcIiwgXCJMbiBBQVQgQWdlIDI4IG1vbnRocyhtZy9nKVwiLCBcIkxuIE5FTyBBZ2UgMjggbW9udGhzIChubW9sL0wpXCIpXG4gXG50YmwxIDwtIGdyb3d0aF90YmwoXCJNYXRlcm5hbCBDb3J0aXNvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnNcIiwgZXhwb192YXIsIG91dF92YXIsIGV4cG9zdXJlLCBvdXRjb21lLCBIMSwgSDFhZGosIFQpXG5gYGAifQ== -->
-<pre class="r"><code>#### Table 1 Results ####
+<pre><code>
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-chunk-end --&gt;
+
+
+&lt;!-- rnb-text-begin --&gt;
+
+
+
+&lt;!-- rnb-text-end --&gt;
+
+
+&lt;!-- rnb-chunk-begin --&gt;
+
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dUl5TWpJeUJVWVdKc1pTQXhJRkpsYzNWc2RITWdJeU1qSTF4dUl5TWpJRzVoYldVNklITjBjbWx1WnlCdVlXMWxJRzltSUdkeWIzVndJRzltSUdWNGNHOXpkWEpsYzF4dUlDQWpJeU1nWlhod2IxOTJZWEk2SUhabFkzUnZjaUJ2WmlCemRISnBibWNnWlhod2IzTjFjbVZ6SUhSdklHbHVZMngxWkdVZ2FXNGdkR0ZpYkdWY2JpQWdJeU1qSUc5MWRGOTJZWEk2SUhabFkzUnZjaUJ2WmlCemRISnBibWNnYjNWMFkyOXRaWE1nZEc4Z2FXNWpiSFZrWlNCcGJpQjBZV0pzWlZ4dUlDQWpJeU1nWlhod2IzTjFjbVU2SUhabFkzUnZjaUJ2WmlCemRISnBibWNnWlhod2IzTjFjbVVnZG1GeWFXRmliR1VnYm1GdFpYTmNiaUFnSXlNaklHOTFkR052YldVNklIWmxZM1J2Y2lCdlppQnpkSEpwYm1jZ2IzVjBZMjl0WlNCMllYSnBZV0pzWlNCdVlXMWxjMXh1SUNBakl5TWdjbVZ6ZFd4MGN6b2daR0YwWVNCbWNtRnRaU0IzYVhSb0lIVnVZV1JxZFhOMFpXUWdjbVZ6ZFd4MGMxeHVJQ0FqSXlNZ2NtVnpkV3gwYzE5aFpHbzZJR1JoZEdFZ1puSmhiV1VnZDJsMGFDQmhaR3AxYzNSbFpDQnlaWE4xYkhSelhHNGdJQ01qSXlCaFpHcGZiMjVzZVRvZ1ZDQnZjaUJHSUdsbUlGUWdkMmxzYkNCd2NtOWtkV05sSUhSaFlteGxJSGRwZEdnZ2IyNXNlU0IwYUdVZ1lXUnFkWE4wWldRZ2NtVnpkV3gwY3l3Z2IzUm9aWEozYVhObElIZHBiR3dnWkdsemNHeGhlU0JoYkd3Z2NtVnpkV3gwY3lCMGIyZGxkR2hsY2x4dUlDQmNiaUFnSXlNaklIUm9hWE1nWm5WdVkzUnBiMjRnY0hKdlpIVmpaWE1nWVNCMFlXSnNaU0IwYUdGMElHTmhiaUJpWlNCellYWmxaQ0JoY3lCaElHTnpkbHh1WEc1bGVIQnZjM1Z5WlNBOExTQmpLRnhjYkc1ZmNISmxaMTlqYjNKMFhGd3BJRnh1YjNWMFkyOXRaU0E4TFNCaktGeGNiRzVmVEY5amIyNWpYM1F4WEZ3c0lGeGNiRzVmVFY5amIyNWpYM1F4WEZ3c0lGeGNiRzVmYlhCdk1WeGNMQ0JjWEd4dVgyRmhkREZjWEN3Z1hGeHNibDl1Wlc4eFhGd3NJRnhjYkc1ZlRGOWpiMjVqWDNReVhGd3NJRnhjYkc1ZlRWOWpiMjVqWDNReVhGd3NJRnhjYkc1ZmJYQnZNbHhjTENCY1hHeHVYMkZoZERKY1hDd2dYRnhzYmw5dVpXOHlYRndzSUZ4Y2JHNWZjbVZuTWx4Y0xDQmNYR3h1WDB4ZlkyOXVZMTkwTTF4Y0xDQmNYR3h1WDAxZlkyOXVZMTkwTTF4Y0xGeGNiRzVmYlhCdk0xeGNMQ0JjWEd4dVgyRmhkRE5jWEN3Z1hGeHNibDl1Wlc4elhGd3BYRzRnWEc1bGVIQnZYM1poY2lBOExTQmpLRnhjVEc0Z1EyOXlkR2x6YjJ3Z0tIVm5MMlJNS1Z4Y0tTQmNiaUJjYm05MWRGOTJZWElnUEMwZ1l5aGNYRXh1SUV4aFkzUjFiRzl6WlNCQloyVWdNeUJ0YjI1MGFITWdLRzF0YjJ3dlRDbGNYQ3dnWEZ4TWJpQk5ZVzV1YVhSdmJDQkJaMlVnTXlCdGIyNTBhSE1nS0cxdGIyd3ZUQ2xjWEN3Z1hGeE1iaUJOVUU4Z1FXZGxJRE1nYlc5dWRHaHpJQ2h1Wnk5dFRDbGNYQ3dnWEZ4TWJpQkJRVlFnUVdkbElETWdiVzl1ZEdoektHMW5MMmNwWEZ3c0lGeGNURzRnVGtWUElFRm5aU0F6SUcxdmJuUm9jeUFvYm0xdmJDOU1LVnhjTENCY1hFeHVJRXhoWTNSMWJHOXpaU0JCWjJVZ01UUWdiVzl1ZEdoeklDaHRiVzlzTDB3cFhGd3NJRnhjVEc0Z1RXRnVibWwwYjJ3Z1FXZGxJREUwSUcxdmJuUm9jeUFvYlcxdmJDOU1LVnhjTENCY1hFeHVJRTFRVHlCQloyVWdNVFFnYlc5dWRHaHpJQ2h1Wnk5dFRDbGNYQ3dnWEZ4TWJpQkJRVlFnUVdkbElERTBJRzF2Ym5Sb2N5aHRaeTluS1Z4Y0xDQmNYRXh1SUU1RlR5QkJaMlVnTVRRZ2JXOXVkR2h6SUNodWJXOXNMMHdwWEZ3c0lGeGNURzRnVWtWSE1jNnlJRUZuWlNBeE5DQnRiMjUwYUhNZ0tNSzFaeTl0VENsY1hDd2dYRnhNYmlCTVlXTjBkV3h2YzJVZ01qZ2diVzl1ZEdoeklDaHRiVzlzTDB3cFhGd3NJRnhjVEc0Z1RXRnVibWwwYjJ3Z1FXZGxJREk0SUcxdmJuUm9jeUFvYlcxdmJDOU1LVnhjTENCY1hFeHVJRTFRVHlCQloyVWdNamdnYlc5dWRHaHpJQ2h1Wnk5dFRDbGNYQ3dnWEZ4TWJpQkJRVlFnUVdkbElESTRJRzF2Ym5Sb2N5aHRaeTluS1Z4Y0xDQmNYRXh1SUU1RlR5QkJaMlVnTWpnZ2JXOXVkR2h6SUNodWJXOXNMMHdwWEZ3cFhHNGdYRzUwWW13eElEd3RJR2R5YjNkMGFGOTBZbXdvWEZ4TllYUmxjbTVoYkNCRGIzSjBhWE52YkNCaGJtUWdRMmhwYkdRZ1JVVkVJRUpwYjIxaGNtdGxjbk5jWEN3Z1pYaHdiMTkyWVhJc0lHOTFkRjkyWVhJc0lHVjRjRzl6ZFhKbExDQnZkWFJqYjIxbExDQklNU3dnU0RGaFpHb3NJRlFwWEc1Z1lHQmNibUJnWUhKY2JuUmliREZtYkdWNElEd3RJR2R5YjNkMGFGOTBZbXhmWm14bGVDaGNYRTFoZEdWeWJtRnNJRU52Y25ScGMyOXNJR0Z1WkNCRlJVUmNYQ3dnWlhod2IxOTJZWElzSUc5MWRGOTJZWElzSUdWNGNHOXpkWEpsTENCdmRYUmpiMjFsTENCSU1Td2dTREZoWkdvc0lGUXNJREV1TVN3Z01TNDBLVnh1ZEdKc01YTjFjSEFnUEMwZ1ozSnZkM1JvWDNSaWJDaGNYRTFoZEdWeWJtRnNJRU52Y25ScGMyOXNJR0Z1WkNCRGFHbHNaQ0JGUlVRZ1FtbHZiV0Z5YTJWeWMxeGNMQ0JsZUhCdlgzWmhjaXdnYjNWMFgzWmhjaXdnWlhod2IzTjFjbVVzSUc5MWRHTnZiV1VzSUVneExDQklNV0ZrYWlsY2JuUmliREZtYkdWNGMzVndjQ0E4TFNCbmNtOTNkR2hmZEdKc1gyWnNaWGdvWEZ4TllYUmxjbTVoYkNCRGIzSjBhWE52YkNCaGJtUWdRMmhwYkdRZ1JVVkVJRUpwYjIxaGNtdGxjbk5jWEN3Z1pYaHdiMTkyWVhJc0lHOTFkRjkyWVhJc0lHVjRjRzl6ZFhKbExDQnZkWFJqYjIxbExDQklNU3dnU0RGaFpHb3BYRzRnWEc0akl5TWpJRlJoWW14bElETWdVbVZ6ZFd4MGN5QWpJeU1qWEc1Y2JtVjRjRzl6ZFhKbElEd3RJR01vWEZ4c2JsOXdjbVZuWDJWemRISnBYRndwSUZ4dWIzVjBZMjl0WlNBOExTQmpLRnhjYkc1ZlRGOWpiMjVqWDNReFhGd3NJRnhjYkc1ZlRWOWpiMjVqWDNReFhGd3NJRnhjYkc1ZmJYQnZNVnhjTENCY1hHeHVYMkZoZERGY1hDd2dYRnhzYmw5dVpXOHhYRndzSUZ4Y2JHNWZURjlqYjI1algzUXlYRndzSUZ4Y2JHNWZUVjlqYjI1algzUXlYRndzSUZ4Y2JHNWZiWEJ2TWx4Y0xDQmNYR3h1WDJGaGRESmNYQ3dnWEZ4c2JsOXVaVzh5WEZ3c0lGeGNiRzVmY21Wbk1seGNMQ0JjWEd4dVgweGZZMjl1WTE5ME0xeGNMQ0JjWEd4dVgwMWZZMjl1WTE5ME0xeGNMRnhjYkc1ZmJYQnZNMXhjTENCY1hHeHVYMkZoZEROY1hDd2dYRnhzYmw5dVpXOHpYRndwWEc0Z1hHNWxlSEJ2WDNaaGNpQThMU0JqS0Z4Y1RHNGdSWE4wY21sdmJDQW9ibWN2YlV3cFhGd3BJRnh1SUZ4dWIzVjBYM1poY2lBOExTQmpLRnhjVEc0Z1RHRmpkSFZzYjNObElFRm5aU0F6SUcxdmJuUm9jeUFvYlcxdmJDOU1LVnhjTENCY1hFeHVJRTFoYm01cGRHOXNJRUZuWlNBeklHMXZiblJvY3lBb2JXMXZiQzlNS1Z4Y0xDQmNYRXh1SUUxUVR5QkJaMlVnTXlCdGIyNTBhSE1nS0c1bkwyMU1LVnhjTENCY1hFeHVJRUZCVkNCQloyVWdNeUJ0YjI1MGFITW9iV2N2WnlsY1hDd2dYRnhNYmlCT1JVOGdRV2RsSURNZ2JXOXVkR2h6SUNodWJXOXNMMHdwWEZ3c0lGeGNURzRnVEdGamRIVnNiM05sSUVGblpTQXhOQ0J0YjI1MGFITWdLRzF0YjJ3dlRDbGNYQ3dnWEZ4TWJpQk5ZVzV1YVhSdmJDQkJaMlVnTVRRZ2JXOXVkR2h6SUNodGJXOXNMMHdwWEZ3c0lGeGNURzRnVFZCUElFRm5aU0F4TkNCdGIyNTBhSE1nS0c1bkwyMU1LVnhjTENCY1hFeHVJRUZCVkNCQloyVWdNVFFnYlc5dWRHaHpLRzFuTDJjcFhGd3NJRnhjVEc0Z1RrVlBJRUZuWlNBeE5DQnRiMjUwYUhNZ0tHNXRiMnd2VENsY1hDd2dYRnhNYmlCU1JVY3h6cklnUVdkbElERTBJRzF2Ym5Sb2N5QW93clZuTDIxTUtWeGNMQ0JjWEV4dUlFeGhZM1IxYkc5elpTQXlPQ0J0YjI1MGFITWdLRzF0YjJ3dlRDbGNYQ3dnWEZ4TWJpQk5ZVzV1YVhSdmJDQkJaMlVnTWpnZ2JXOXVkR2h6SUNodGJXOXNMMHdwWEZ3c0lGeGNURzRnVFZCUElFRm5aU0F5T0NCdGIyNTBhSE1nS0c1bkwyMU1LVnhjTENCY1hFeHVJRUZCVkNCQloyVWdNamdnYlc5dWRHaHpLRzFuTDJjcFhGd3NJRnhjVEc0Z1RrVlBJRUZuWlNBeU9DQnRiMjUwYUhNZ0tHNXRiMnd2VENsY1hDbGNiaUJjYm5SaWJETWdQQzBnWjNKdmQzUm9YM1JpYkNoY1hFMWhkR1Z5Ym1Gc0lFVnpkSEpwYjJ3Z1lXNWtJRU5vYVd4a0lFVkZSQ0JDYVc5dFlYSnJaWEp6WEZ3c0lHVjRjRzlmZG1GeUxDQnZkWFJmZG1GeUxDQmxlSEJ2YzNWeVpTd2diM1YwWTI5dFpTd2dTRE1zSUVnellXUnFMQ0JVS1Z4dVlHQmdYRzVnWUdBaWZRPT0gLS0+XG5cbmBgYHJcbmBgYHJcbiMjIyMgVGFibGUgMSBSZXN1bHRzICMjIyNcbiMjIyBuYW1lOiBzdHJpbmcgbmFtZSBvZiBncm91cCBvZiBleHBvc3VyZXNcbiAgIyMjIGV4cG9fdmFyOiB2ZWN0b3Igb2Ygc3RyaW5nIGV4cG9zdXJlcyB0byBpbmNsdWRlIGluIHRhYmxlXG4gICMjIyBvdXRfdmFyOiB2ZWN0b3Igb2Ygc3RyaW5nIG91dGNvbWVzIHRvIGluY2x1ZGUgaW4gdGFibGVcbiAgIyMjIGV4cG9zdXJlOiB2ZWN0b3Igb2Ygc3RyaW5nIGV4cG9zdXJlIHZhcmlhYmxlIG5hbWVzXG4gICMjIyBvdXRjb21lOiB2ZWN0b3Igb2Ygc3RyaW5nIG91dGNvbWUgdmFyaWFibGUgbmFtZXNcbiAgIyMjIHJlc3VsdHM6IGRhdGEgZnJhbWUgd2l0aCB1bmFkanVzdGVkIHJlc3VsdHNcbiAgIyMjIHJlc3VsdHNfYWRqOiBkYXRhIGZyYW1lIHdpdGggYWRqdXN0ZWQgcmVzdWx0c1xuICAjIyMgYWRqX29ubHk6IFQgb3IgRiBpZiBUIHdpbGwgcHJvZHVjZSB0YWJsZSB3aXRoIG9ubHkgdGhlIGFkanVzdGVkIHJlc3VsdHMsIG90aGVyd2lzZSB3aWxsIGRpc3BsYXkgYWxsIHJlc3VsdHMgdG9nZXRoZXJcbiAgXG4gICMjIyB0aGlzIGZ1bmN0aW9uIHByb2R1Y2VzIGEgdGFibGUgdGhhdCBjYW4gYmUgc2F2ZWQgYXMgYSBjc3ZcblxuZXhwb3N1cmUgPC0gYyhcXGxuX3ByZWdfY29ydFxcKSBcbm91dGNvbWUgPC0gYyhcXGxuX0xfY29uY190MVxcLCBcXGxuX01fY29uY190MVxcLCBcXGxuX21wbzFcXCwgXFxsbl9hYXQxXFwsIFxcbG5fbmVvMVxcLCBcXGxuX0xfY29uY190MlxcLCBcXGxuX01fY29uY190MlxcLCBcXGxuX21wbzJcXCwgXFxsbl9hYXQyXFwsIFxcbG5fbmVvMlxcLCBcXGxuX3JlZzJcXCwgXFxsbl9MX2NvbmNfdDNcXCwgXFxsbl9NX2NvbmNfdDNcXCxcXGxuX21wbzNcXCwgXFxsbl9hYXQzXFwsIFxcbG5fbmVvM1xcKVxuIFxuZXhwb192YXIgPC0gYyhcXExuIENvcnRpc29sICh1Zy9kTClcXCkgXG4gXG5vdXRfdmFyIDwtIGMoXFxMbiBMYWN0dWxvc2UgQWdlIDMgbW9udGhzIChtbW9sL0wpXFwsIFxcTG4gTWFubml0b2wgQWdlIDMgbW9udGhzIChtbW9sL0wpXFwsIFxcTG4gTVBPIEFnZSAzIG1vbnRocyAobmcvbUwpXFwsIFxcTG4gQUFUIEFnZSAzIG1vbnRocyhtZy9nKVxcLCBcXExuIE5FTyBBZ2UgMyBtb250aHMgKG5tb2wvTClcXCwgXFxMbiBMYWN0dWxvc2UgQWdlIDE0IG1vbnRocyAobW1vbC9MKVxcLCBcXExuIE1hbm5pdG9sIEFnZSAxNCBtb250aHMgKG1tb2wvTClcXCwgXFxMbiBNUE8gQWdlIDE0IG1vbnRocyAobmcvbUwpXFwsIFxcTG4gQUFUIEFnZSAxNCBtb250aHMobWcvZylcXCwgXFxMbiBORU8gQWdlIDE0IG1vbnRocyAobm1vbC9MKVxcLCBcXExuIFJFRzHOsiBBZ2UgMTQgbW9udGhzICjCtWcvbUwpXFwsIFxcTG4gTGFjdHVsb3NlIDI4IG1vbnRocyAobW1vbC9MKVxcLCBcXExuIE1hbm5pdG9sIEFnZSAyOCBtb250aHMgKG1tb2wvTClcXCwgXFxMbiBNUE8gQWdlIDI4IG1vbnRocyAobmcvbUwpXFwsIFxcTG4gQUFUIEFnZSAyOCBtb250aHMobWcvZylcXCwgXFxMbiBORU8gQWdlIDI4IG1vbnRocyAobm1vbC9MKVxcKVxuIFxudGJsMSA8LSBncm93dGhfdGJsKFxcTWF0ZXJuYWwgQ29ydGlzb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzXFwsIGV4cG9fdmFyLCBvdXRfdmFyLCBleHBvc3VyZSwgb3V0Y29tZSwgSDEsIEgxYWRqLCBUKVxuYGBgXG5gYGByXG50YmwxZmxleCA8LSBncm93dGhfdGJsX2ZsZXgoXFxNYXRlcm5hbCBDb3J0aXNvbCBhbmQgRUVEXFwsIGV4cG9fdmFyLCBvdXRfdmFyLCBleHBvc3VyZSwgb3V0Y29tZSwgSDEsIEgxYWRqLCBULCAxLjEsIDEuNClcbnRibDFzdXBwIDwtIGdyb3d0aF90YmwoXFxNYXRlcm5hbCBDb3J0aXNvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnNcXCwgZXhwb192YXIsIG91dF92YXIsIGV4cG9zdXJlLCBvdXRjb21lLCBIMSwgSDFhZGopXG50YmwxZmxleHN1cHAgPC0gZ3Jvd3RoX3RibF9mbGV4KFxcTWF0ZXJuYWwgQ29ydGlzb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzXFwsIGV4cG9fdmFyLCBvdXRfdmFyLCBleHBvc3VyZSwgb3V0Y29tZSwgSDEsIEgxYWRqKVxuIFxuIyMjIyBUYWJsZSAzIFJlc3VsdHMgIyMjI1xuXG5leHBvc3VyZSA8LSBjKFxcbG5fcHJlZ19lc3RyaVxcKSBcbm91dGNvbWUgPC0gYyhcXGxuX0xfY29uY190MVxcLCBcXGxuX01fY29uY190MVxcLCBcXGxuX21wbzFcXCwgXFxsbl9hYXQxXFwsIFxcbG5fbmVvMVxcLCBcXGxuX0xfY29uY190MlxcLCBcXGxuX01fY29uY190MlxcLCBcXGxuX21wbzJcXCwgXFxsbl9hYXQyXFwsIFxcbG5fbmVvMlxcLCBcXGxuX3JlZzJcXCwgXFxsbl9MX2NvbmNfdDNcXCwgXFxsbl9NX2NvbmNfdDNcXCxcXGxuX21wbzNcXCwgXFxsbl9hYXQzXFwsIFxcbG5fbmVvM1xcKVxuIFxuZXhwb192YXIgPC0gYyhcXExuIEVzdHJpb2wgKG5nL21MKVxcKSBcbiBcbm91dF92YXIgPC0gYyhcXExuIExhY3R1bG9zZSBBZ2UgMyBtb250aHMgKG1tb2wvTClcXCwgXFxMbiBNYW5uaXRvbCBBZ2UgMyBtb250aHMgKG1tb2wvTClcXCwgXFxMbiBNUE8gQWdlIDMgbW9udGhzIChuZy9tTClcXCwgXFxMbiBBQVQgQWdlIDMgbW9udGhzKG1nL2cpXFwsIFxcTG4gTkVPIEFnZSAzIG1vbnRocyAobm1vbC9MKVxcLCBcXExuIExhY3R1bG9zZSBBZ2UgMTQgbW9udGhzIChtbW9sL0wpXFwsIFxcTG4gTWFubml0b2wgQWdlIDE0IG1vbnRocyAobW1vbC9MKVxcLCBcXExuIE1QTyBBZ2UgMTQgbW9udGhzIChuZy9tTClcXCwgXFxMbiBBQVQgQWdlIDE0IG1vbnRocyhtZy9nKVxcLCBcXExuIE5FTyBBZ2UgMTQgbW9udGhzIChubW9sL0wpXFwsIFxcTG4gUkVHMc6yIEFnZSAxNCBtb250aHMgKMK1Zy9tTClcXCwgXFxMbiBMYWN0dWxvc2UgMjggbW9udGhzIChtbW9sL0wpXFwsIFxcTG4gTWFubml0b2wgQWdlIDI4IG1vbnRocyAobW1vbC9MKVxcLCBcXExuIE1QTyBBZ2UgMjggbW9udGhzIChuZy9tTClcXCwgXFxMbiBBQVQgQWdlIDI4IG1vbnRocyhtZy9nKVxcLCBcXExuIE5FTyBBZ2UgMjggbW9udGhzIChubW9sL0wpXFwpXG4gXG50YmwzIDwtIGdyb3d0aF90YmwoXFxNYXRlcm5hbCBFc3RyaW9sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1xcLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgzLCBIM2FkaiwgVClcbmBgYFxuYGBgXG5cbjwhLS0gcm5iLXNvdXJjZS1lbmQgLS0+XG4ifQ== --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxuIyMjIyBUYWJsZSAxIFJlc3VsdHMgIyMjI1xuIyMjIG5hbWU6IHN0cmluZyBuYW1lIG9mIGdyb3VwIG9mIGV4cG9zdXJlc1xuICAjIyMgZXhwb192YXI6IHZlY3RvciBvZiBzdHJpbmcgZXhwb3N1cmVzIHRvIGluY2x1ZGUgaW4gdGFibGVcbiAgIyMjIG91dF92YXI6IHZlY3RvciBvZiBzdHJpbmcgb3V0Y29tZXMgdG8gaW5jbHVkZSBpbiB0YWJsZVxuICAjIyMgZXhwb3N1cmU6IHZlY3RvciBvZiBzdHJpbmcgZXhwb3N1cmUgdmFyaWFibGUgbmFtZXNcbiAgIyMjIG91dGNvbWU6IHZlY3RvciBvZiBzdHJpbmcgb3V0Y29tZSB2YXJpYWJsZSBuYW1lc1xuICAjIyMgcmVzdWx0czogZGF0YSBmcmFtZSB3aXRoIHVuYWRqdXN0ZWQgcmVzdWx0c1xuICAjIyMgcmVzdWx0c19hZGo6IGRhdGEgZnJhbWUgd2l0aCBhZGp1c3RlZCByZXN1bHRzXG4gICMjIyBhZGpfb25seTogVCBvciBGIGlmIFQgd2lsbCBwcm9kdWNlIHRhYmxlIHdpdGggb25seSB0aGUgYWRqdXN0ZWQgcmVzdWx0cywgb3RoZXJ3aXNlIHdpbGwgZGlzcGxheSBhbGwgcmVzdWx0cyB0b2dldGhlclxuICBcbiAgIyMjIHRoaXMgZnVuY3Rpb24gcHJvZHVjZXMgYSB0YWJsZSB0aGF0IGNhbiBiZSBzYXZlZCBhcyBhIGNzdlxuXG5leHBvc3VyZSA8LSBjKFxcbG5fcHJlZ19jb3J0XFwpIFxub3V0Y29tZSA8LSBjKFxcbG5fTF9jb25jX3QxXFwsIFxcbG5fTV9jb25jX3QxXFwsIFxcbG5fbXBvMVxcLCBcXGxuX2FhdDFcXCwgXFxsbl9uZW8xXFwsIFxcbG5fTF9jb25jX3QyXFwsIFxcbG5fTV9jb25jX3QyXFwsIFxcbG5fbXBvMlxcLCBcXGxuX2FhdDJcXCwgXFxsbl9uZW8yXFwsIFxcbG5fcmVnMlxcLCBcXGxuX0xfY29uY190M1xcLCBcXGxuX01fY29uY190M1xcLFxcbG5fbXBvM1xcLCBcXGxuX2FhdDNcXCwgXFxsbl9uZW8zXFwpXG4gXG5leHBvX3ZhciA8LSBjKFxcTG4gQ29ydGlzb2wgKHVnL2RMKVxcKSBcbiBcbm91dF92YXIgPC0gYyhcXExuIExhY3R1bG9zZSBBZ2UgMyBtb250aHMgKG1tb2wvTClcXCwgXFxMbiBNYW5uaXRvbCBBZ2UgMyBtb250aHMgKG1tb2wvTClcXCwgXFxMbiBNUE8gQWdlIDMgbW9udGhzIChuZy9tTClcXCwgXFxMbiBBQVQgQWdlIDMgbW9udGhzKG1nL2cpXFwsIFxcTG4gTkVPIEFnZSAzIG1vbnRocyAobm1vbC9MKVxcLCBcXExuIExhY3R1bG9zZSBBZ2UgMTQgbW9udGhzIChtbW9sL0wpXFwsIFxcTG4gTWFubml0b2wgQWdlIDE0IG1vbnRocyAobW1vbC9MKVxcLCBcXExuIE1QTyBBZ2UgMTQgbW9udGhzIChuZy9tTClcXCwgXFxMbiBBQVQgQWdlIDE0IG1vbnRocyhtZy9nKVxcLCBcXExuIE5FTyBBZ2UgMTQgbW9udGhzIChubW9sL0wpXFwsIFxcTG4gUkVHMc6yIEFnZSAxNCBtb250aHMgKMK1Zy9tTClcXCwgXFxMbiBMYWN0dWxvc2UgMjggbW9udGhzIChtbW9sL0wpXFwsIFxcTG4gTWFubml0b2wgQWdlIDI4IG1vbnRocyAobW1vbC9MKVxcLCBcXExuIE1QTyBBZ2UgMjggbW9udGhzIChuZy9tTClcXCwgXFxMbiBBQVQgQWdlIDI4IG1vbnRocyhtZy9nKVxcLCBcXExuIE5FTyBBZ2UgMjggbW9udGhzIChubW9sL0wpXFwpXG4gXG50YmwxIDwtIGdyb3d0aF90YmwoXFxNYXRlcm5hbCBDb3J0aXNvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnNcXCwgZXhwb192YXIsIG91dF92YXIsIGV4cG9zdXJlLCBvdXRjb21lLCBIMSwgSDFhZGosIFQpXG5gYGBcbmBgYHJcbnRibDFmbGV4IDwtIGdyb3d0aF90YmxfZmxleChcXE1hdGVybmFsIENvcnRpc29sIGFuZCBFRURcXCwgZXhwb192YXIsIG91dF92YXIsIGV4cG9zdXJlLCBvdXRjb21lLCBIMSwgSDFhZGosIFQsIDEuMSwgMS40KVxudGJsMXN1cHAgPC0gZ3Jvd3RoX3RibChcXE1hdGVybmFsIENvcnRpc29sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1xcLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgxLCBIMWFkailcbnRibDFmbGV4c3VwcCA8LSBncm93dGhfdGJsX2ZsZXgoXFxNYXRlcm5hbCBDb3J0aXNvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnNcXCwgZXhwb192YXIsIG91dF92YXIsIGV4cG9zdXJlLCBvdXRjb21lLCBIMSwgSDFhZGopXG4gXG4jIyMjIFRhYmxlIDMgUmVzdWx0cyAjIyMjXG5cbmV4cG9zdXJlIDwtIGMoXFxsbl9wcmVnX2VzdHJpXFwpIFxub3V0Y29tZSA8LSBjKFxcbG5fTF9jb25jX3QxXFwsIFxcbG5fTV9jb25jX3QxXFwsIFxcbG5fbXBvMVxcLCBcXGxuX2FhdDFcXCwgXFxsbl9uZW8xXFwsIFxcbG5fTF9jb25jX3QyXFwsIFxcbG5fTV9jb25jX3QyXFwsIFxcbG5fbXBvMlxcLCBcXGxuX2FhdDJcXCwgXFxsbl9uZW8yXFwsIFxcbG5fcmVnMlxcLCBcXGxuX0xfY29uY190M1xcLCBcXGxuX01fY29uY190M1xcLFxcbG5fbXBvM1xcLCBcXGxuX2FhdDNcXCwgXFxsbl9uZW8zXFwpXG4gXG5leHBvX3ZhciA8LSBjKFxcTG4gRXN0cmlvbCAobmcvbUwpXFwpIFxuIFxub3V0X3ZhciA8LSBjKFxcTG4gTGFjdHVsb3NlIEFnZSAzIG1vbnRocyAobW1vbC9MKVxcLCBcXExuIE1hbm5pdG9sIEFnZSAzIG1vbnRocyAobW1vbC9MKVxcLCBcXExuIE1QTyBBZ2UgMyBtb250aHMgKG5nL21MKVxcLCBcXExuIEFBVCBBZ2UgMyBtb250aHMobWcvZylcXCwgXFxMbiBORU8gQWdlIDMgbW9udGhzIChubW9sL0wpXFwsIFxcTG4gTGFjdHVsb3NlIEFnZSAxNCBtb250aHMgKG1tb2wvTClcXCwgXFxMbiBNYW5uaXRvbCBBZ2UgMTQgbW9udGhzIChtbW9sL0wpXFwsIFxcTG4gTVBPIEFnZSAxNCBtb250aHMgKG5nL21MKVxcLCBcXExuIEFBVCBBZ2UgMTQgbW9udGhzKG1nL2cpXFwsIFxcTG4gTkVPIEFnZSAxNCBtb250aHMgKG5tb2wvTClcXCwgXFxMbiBSRUcxzrIgQWdlIDE0IG1vbnRocyAowrVnL21MKVxcLCBcXExuIExhY3R1bG9zZSAyOCBtb250aHMgKG1tb2wvTClcXCwgXFxMbiBNYW5uaXRvbCBBZ2UgMjggbW9udGhzIChtbW9sL0wpXFwsIFxcTG4gTVBPIEFnZSAyOCBtb250aHMgKG5nL21MKVxcLCBcXExuIEFBVCBBZ2UgMjggbW9udGhzKG1nL2cpXFwsIFxcTG4gTkVPIEFnZSAyOCBtb250aHMgKG5tb2wvTClcXClcbiBcbnRibDMgPC0gZ3Jvd3RoX3RibChcXE1hdGVybmFsIEVzdHJpb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzXFwsIGV4cG9fdmFyLCBvdXRfdmFyLCBleHBvc3VyZSwgb3V0Y29tZSwgSDMsIEgzYWRqLCBUKVxuYGBgXG5gYGAifQ== --&gt;
+
+```r
+```r
+#### Table 1 Results ####
 ### name: string name of group of exposures
   ### expo_var: vector of string exposures to include in table
   ### out_var: vector of string outcomes to include in table
@@ -1957,58 +2106,106 @@ full_adj_res &lt;- rbind(H1adj, H3adj)</code></pre>
   
   ### this function produces a table that can be saved as a csv
 
-exposure &lt;- c(&quot;ln_preg_cort&quot;) 
-outcome &lt;- c(&quot;ln_L_conc_t1&quot;, &quot;ln_M_conc_t1&quot;, &quot;ln_mpo1&quot;, &quot;ln_aat1&quot;, &quot;ln_neo1&quot;, &quot;ln_L_conc_t2&quot;, &quot;ln_M_conc_t2&quot;, &quot;ln_mpo2&quot;, &quot;ln_aat2&quot;, &quot;ln_neo2&quot;, &quot;ln_reg2&quot;, &quot;ln_L_conc_t3&quot;, &quot;ln_M_conc_t3&quot;,&quot;ln_mpo3&quot;, &quot;ln_aat3&quot;, &quot;ln_neo3&quot;)
+exposure &lt;- c(\ln_preg_cort\) 
+outcome &lt;- c(\ln_L_conc_t1\, \ln_M_conc_t1\, \ln_mpo1\, \ln_aat1\, \ln_neo1\, \ln_L_conc_t2\, \ln_M_conc_t2\, \ln_mpo2\, \ln_aat2\, \ln_neo2\, \ln_reg2\, \ln_L_conc_t3\, \ln_M_conc_t3\,\ln_mpo3\, \ln_aat3\, \ln_neo3\)
  
-expo_var &lt;- c(&quot;Ln Cortisol (ug/dL)&quot;) 
+expo_var &lt;- c(\Ln Cortisol (ug/dL)\) 
  
-out_var &lt;- c(&quot;Ln Lactulose Age 3 months (mmol/L)&quot;, &quot;Ln Mannitol Age 3 months (mmol/L)&quot;, &quot;Ln MPO Age 3 months (ng/mL)&quot;, &quot;Ln AAT Age 3 months(mg/g)&quot;, &quot;Ln NEO Age 3 months (nmol/L)&quot;, &quot;Ln Lactulose Age 14 months (mmol/L)&quot;, &quot;Ln Mannitol Age 14 months (mmol/L)&quot;, &quot;Ln MPO Age 14 months (ng/mL)&quot;, &quot;Ln AAT Age 14 months(mg/g)&quot;, &quot;Ln NEO Age 14 months (nmol/L)&quot;, &quot;Ln REG1β Age 14 months (µg/mL)&quot;, &quot;Ln Lactulose 28 months (mmol/L)&quot;, &quot;Ln Mannitol Age 28 months (mmol/L)&quot;, &quot;Ln MPO Age 28 months (ng/mL)&quot;, &quot;Ln AAT Age 28 months(mg/g)&quot;, &quot;Ln NEO Age 28 months (nmol/L)&quot;)
+out_var &lt;- c(\Ln Lactulose Age 3 months (mmol/L)\, \Ln Mannitol Age 3 months (mmol/L)\, \Ln MPO Age 3 months (ng/mL)\, \Ln AAT Age 3 months(mg/g)\, \Ln NEO Age 3 months (nmol/L)\, \Ln Lactulose Age 14 months (mmol/L)\, \Ln Mannitol Age 14 months (mmol/L)\, \Ln MPO Age 14 months (ng/mL)\, \Ln AAT Age 14 months(mg/g)\, \Ln NEO Age 14 months (nmol/L)\, \Ln REG1β Age 14 months (µg/mL)\, \Ln Lactulose 28 months (mmol/L)\, \Ln Mannitol Age 28 months (mmol/L)\, \Ln MPO Age 28 months (ng/mL)\, \Ln AAT Age 28 months(mg/g)\, \Ln NEO Age 28 months (nmol/L)\)
  
-tbl1 &lt;- growth_tbl(&quot;Maternal Cortisol and Child EED Biomarkers&quot;, expo_var, out_var, exposure, outcome, H1, H1adj, T)</code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-frame-begin eyJtZXRhZGF0YSI6eyJjbGFzc2VzIjpbImRhdGEudGFibGUiLCJkYXRhLmZyYW1lIl0sIm5yb3ciOjIsIm5jb2wiOjksInN1bW1hcnkiOnsiRGVzY3JpcHRpb24iOlsiZHQgWzIgw5cgOV0iXX19LCJyZGYiOiJINHNJQUFBQUFBQUFBOFZTWFV2RE1CVE51dGE1d25TZ1B5QVBDbjYxTUdWTUg3V2I0SU02UkdHdnNjMWNYSmFNTkowKytzdFgwemJCa1Rud3pVTFRlOCs5OXpRNUowLzkwWVUvOGdFQWRlRFcxZXFwRUhndno3ZkJKUUN1bzVJYWNFR3orSDZxOHA0S2lxU3RYc2NVNEUvd1A1WHQ2K1E5U3lWT2RINHdGRGdoc1FMZ1l5WmpQc01RU1hqZWxSTTR4Q0xHVEJLS043SC9QdHo3Mi9CK3hQRjRUR0tpMnVEUlZmY1FSbmZIbTVvYncyQ0JhSVl0b1p1Q2Y0UU16WENxa2xZeCtLV1dQTStYVnFNWFU1U21tdDJBZm9Ja0NzZEN6ZHZ0aHJOZG1saUJKL2RJWXNFUWhSRVhrcVNjUXNRU0dFMElUZUJnMEljM2hNK1FtR0tSbWwxclZjeHBIblN3YSt1cllWdTVDajdWTEdlMnNuQVJyam0xN3YvS1JiQlZhZkM1Skp5cGd6ckZiZlVzZldyQ0F0b1pLNFJKZ25pU3NXblE2UlFpbHZYcWFlbllXWW1iMVQvZFhITjVtbXNMc3pmQ3pJWTlpbDR4MWNtT2NyVTBJSndMd3FSeFM2RnBLTGxFcHMrUE9UVkllVGl3L0FaUm94Q0VwUU1BQUE9PSJ9 -->
-<div data-pagedtable="false">
-<script data-pagedtable-source type="application/json">
-{"columns":[{"label":["Maternal Cortisol and Child EED Biomarkers"],"name":[1],"type":["chr"],"align":["left"]},{"label":["Outcome"],"name":[2],"type":["chr"],"align":["left"]},{"label":["N"],"name":[3],"type":["chr"],"align":["left"]},{"label":["25th Percentile"],"name":[4],"type":["chr"],"align":["left"]},{"label":["75th Percentile"],"name":[5],"type":["chr"],"align":["left"]},{"label":["Outcome, 75th Percentile v. 25th Percentile"],"name":[6],"type":["chr"],"align":["left"]},{"label":[" "],"name":[7],"type":["chr"],"align":["left"]},{"label":[" "],"name":[8],"type":["chr"],"align":["left"]},{"label":[" "],"name":[9],"type":["chr"],"align":["left"]}],"data":[{"1":"","2":"","3":"","4":"","5":"","6":"Adjusted","7":"","8":"","9":""},{"1":"","2":"","3":"","4":"","5":"","6":"Predicted Outcome at 25th Percentile","7":"Predicted Outcome at 75th Percentile","8":"Coefficient (95% CI)","9":"P-value"}],"options":{"columns":{"min":{},"max":[10],"total":[9]},"rows":{"min":[10],"max":[10],"total":[2]},"pages":{}}}
-  </script>
-</div>
-<!-- rnb-frame-end -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxudGJsMWZsZXggPC0gZ3Jvd3RoX3RibF9mbGV4KFwiTWF0ZXJuYWwgQ29ydGlzb2wgYW5kIEVFRFwiLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgxLCBIMWFkaiwgVCwgMS4xLCAxLjQpXG50Ymwxc3VwcCA8LSBncm93dGhfdGJsKFwiTWF0ZXJuYWwgQ29ydGlzb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzXCIsIGV4cG9fdmFyLCBvdXRfdmFyLCBleHBvc3VyZSwgb3V0Y29tZSwgSDEsIEgxYWRqKVxudGJsMWZsZXhzdXBwIDwtIGdyb3d0aF90YmxfZmxleChcIk1hdGVybmFsIENvcnRpc29sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1wiLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgxLCBIMWFkailcbiBcbiMjIyMgVGFibGUgMyBSZXN1bHRzICMjIyNcblxuZXhwb3N1cmUgPC0gYyhcImxuX3ByZWdfZXN0cmlcIikgXG5vdXRjb21lIDwtIGMoXCJsbl9MX2NvbmNfdDFcIiwgXCJsbl9NX2NvbmNfdDFcIiwgXCJsbl9tcG8xXCIsIFwibG5fYWF0MVwiLCBcImxuX25lbzFcIiwgXCJsbl9MX2NvbmNfdDJcIiwgXCJsbl9NX2NvbmNfdDJcIiwgXCJsbl9tcG8yXCIsIFwibG5fYWF0MlwiLCBcImxuX25lbzJcIiwgXCJsbl9yZWcyXCIsIFwibG5fTF9jb25jX3QzXCIsIFwibG5fTV9jb25jX3QzXCIsXCJsbl9tcG8zXCIsIFwibG5fYWF0M1wiLCBcImxuX25lbzNcIilcbiBcbmV4cG9fdmFyIDwtIGMoXCJMbiBFc3RyaW9sIChuZy9tTClcIikgXG4gXG5vdXRfdmFyIDwtIGMoXCJMbiBMYWN0dWxvc2UgQWdlIDMgbW9udGhzIChtbW9sL0wpXCIsIFwiTG4gTWFubml0b2wgQWdlIDMgbW9udGhzIChtbW9sL0wpXCIsIFwiTG4gTVBPIEFnZSAzIG1vbnRocyAobmcvbUwpXCIsIFwiTG4gQUFUIEFnZSAzIG1vbnRocyhtZy9nKVwiLCBcIkxuIE5FTyBBZ2UgMyBtb250aHMgKG5tb2wvTClcIiwgXCJMbiBMYWN0dWxvc2UgQWdlIDE0IG1vbnRocyAobW1vbC9MKVwiLCBcIkxuIE1hbm5pdG9sIEFnZSAxNCBtb250aHMgKG1tb2wvTClcIiwgXCJMbiBNUE8gQWdlIDE0IG1vbnRocyAobmcvbUwpXCIsIFwiTG4gQUFUIEFnZSAxNCBtb250aHMobWcvZylcIiwgXCJMbiBORU8gQWdlIDE0IG1vbnRocyAobm1vbC9MKVwiLCBcIkxuIFJFRzHOsiBBZ2UgMTQgbW9udGhzICjCtWcvbUwpXCIsIFwiTG4gTGFjdHVsb3NlIDI4IG1vbnRocyAobW1vbC9MKVwiLCBcIkxuIE1hbm5pdG9sIEFnZSAyOCBtb250aHMgKG1tb2wvTClcIiwgXCJMbiBNUE8gQWdlIDI4IG1vbnRocyAobmcvbUwpXCIsIFwiTG4gQUFUIEFnZSAyOCBtb250aHMobWcvZylcIiwgXCJMbiBORU8gQWdlIDI4IG1vbnRocyAobm1vbC9MKVwiKVxuIFxudGJsMyA8LSBncm93dGhfdGJsKFwiTWF0ZXJuYWwgRXN0cmlvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnNcIiwgZXhwb192YXIsIG91dF92YXIsIGV4cG9zdXJlLCBvdXRjb21lLCBIMywgSDNhZGosIFQpXG5gYGAifQ== -->
-<pre class="r"><code>tbl1flex &lt;- growth_tbl_flex(&quot;Maternal Cortisol and EED&quot;, expo_var, out_var, exposure, outcome, H1, H1adj, T, 1.1, 1.4)
-tbl1supp &lt;- growth_tbl(&quot;Maternal Cortisol and Child EED Biomarkers&quot;, expo_var, out_var, exposure, outcome, H1, H1adj)
-tbl1flexsupp &lt;- growth_tbl_flex(&quot;Maternal Cortisol and Child EED Biomarkers&quot;, expo_var, out_var, exposure, outcome, H1, H1adj)
+tbl1 &lt;- growth_tbl(\Maternal Cortisol and Child EED Biomarkers\, expo_var, out_var, exposure, outcome, H1, H1adj, T)</code></pre>
+<pre class="r"><code>tbl1flex &lt;- growth_tbl_flex(\Maternal Cortisol and EED\, expo_var, out_var, exposure, outcome, H1, H1adj, T, 1.1, 1.4)
+tbl1supp &lt;- growth_tbl(\Maternal Cortisol and Child EED Biomarkers\, expo_var, out_var, exposure, outcome, H1, H1adj)
+tbl1flexsupp &lt;- growth_tbl_flex(\Maternal Cortisol and Child EED Biomarkers\, expo_var, out_var, exposure, outcome, H1, H1adj)
  
 #### Table 3 Results ####
 
-exposure &lt;- c(&quot;ln_preg_estri&quot;) 
-outcome &lt;- c(&quot;ln_L_conc_t1&quot;, &quot;ln_M_conc_t1&quot;, &quot;ln_mpo1&quot;, &quot;ln_aat1&quot;, &quot;ln_neo1&quot;, &quot;ln_L_conc_t2&quot;, &quot;ln_M_conc_t2&quot;, &quot;ln_mpo2&quot;, &quot;ln_aat2&quot;, &quot;ln_neo2&quot;, &quot;ln_reg2&quot;, &quot;ln_L_conc_t3&quot;, &quot;ln_M_conc_t3&quot;,&quot;ln_mpo3&quot;, &quot;ln_aat3&quot;, &quot;ln_neo3&quot;)
+exposure &lt;- c(\ln_preg_estri\) 
+outcome &lt;- c(\ln_L_conc_t1\, \ln_M_conc_t1\, \ln_mpo1\, \ln_aat1\, \ln_neo1\, \ln_L_conc_t2\, \ln_M_conc_t2\, \ln_mpo2\, \ln_aat2\, \ln_neo2\, \ln_reg2\, \ln_L_conc_t3\, \ln_M_conc_t3\,\ln_mpo3\, \ln_aat3\, \ln_neo3\)
  
-expo_var &lt;- c(&quot;Ln Estriol (ng/mL)&quot;) 
+expo_var &lt;- c(\Ln Estriol (ng/mL)\) 
  
-out_var &lt;- c(&quot;Ln Lactulose Age 3 months (mmol/L)&quot;, &quot;Ln Mannitol Age 3 months (mmol/L)&quot;, &quot;Ln MPO Age 3 months (ng/mL)&quot;, &quot;Ln AAT Age 3 months(mg/g)&quot;, &quot;Ln NEO Age 3 months (nmol/L)&quot;, &quot;Ln Lactulose Age 14 months (mmol/L)&quot;, &quot;Ln Mannitol Age 14 months (mmol/L)&quot;, &quot;Ln MPO Age 14 months (ng/mL)&quot;, &quot;Ln AAT Age 14 months(mg/g)&quot;, &quot;Ln NEO Age 14 months (nmol/L)&quot;, &quot;Ln REG1β Age 14 months (µg/mL)&quot;, &quot;Ln Lactulose 28 months (mmol/L)&quot;, &quot;Ln Mannitol Age 28 months (mmol/L)&quot;, &quot;Ln MPO Age 28 months (ng/mL)&quot;, &quot;Ln AAT Age 28 months(mg/g)&quot;, &quot;Ln NEO Age 28 months (nmol/L)&quot;)
+out_var &lt;- c(\Ln Lactulose Age 3 months (mmol/L)\, \Ln Mannitol Age 3 months (mmol/L)\, \Ln MPO Age 3 months (ng/mL)\, \Ln AAT Age 3 months(mg/g)\, \Ln NEO Age 3 months (nmol/L)\, \Ln Lactulose Age 14 months (mmol/L)\, \Ln Mannitol Age 14 months (mmol/L)\, \Ln MPO Age 14 months (ng/mL)\, \Ln AAT Age 14 months(mg/g)\, \Ln NEO Age 14 months (nmol/L)\, \Ln REG1β Age 14 months (µg/mL)\, \Ln Lactulose 28 months (mmol/L)\, \Ln Mannitol Age 28 months (mmol/L)\, \Ln MPO Age 28 months (ng/mL)\, \Ln AAT Age 28 months(mg/g)\, \Ln NEO Age 28 months (nmol/L)\)
  
-tbl3 &lt;- growth_tbl(&quot;Maternal Estriol and Child EED Biomarkers&quot;, expo_var, out_var, exposure, outcome, H3, H3adj, T)</code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-frame-begin eyJtZXRhZGF0YSI6eyJjbGFzc2VzIjpbImRhdGEudGFibGUiLCJkYXRhLmZyYW1lIl0sIm5yb3ciOjIsIm5jb2wiOjksInN1bW1hcnkiOnsiRGVzY3JpcHRpb24iOlsiZHQgWzIgw5cgOV0iXX19LCJyZGYiOiJINHNJQUFBQUFBQUFBOFZTMFVyRE1CVE51dGE1d25TZ0g1QUhCWWUyTUdXb2o3cE44RUVkb3JEWG1HWXVMa3RHbWs0Zi9mTFZ0RTF3WkFxK1dXaDY3cm4zbmlibjVuRXdQZ3ZISVFDZ0R2eTZYZ01OUWZEOGRCTmRBT0I3T3FnQkh6U0w3NGRPNzJsUUJHMzllallCdjhIL1pMYXZrcmNzVlNReDhjRklrb1JpVGNDSFRHRXhKeEFwZU5wVFV6Z2lFaE91S0NPL3FmL2NmUDYzNXYyK0lKTUp4VlNYd2FQTDNpSHMzM1orSzI2TW9pVmlHWEdNYmtyeEhuTTBKNmtPV2tYanAxN3lQRjg1aFFGbUtFMk51aVhEQkNrVVQ2VHVkOHV0WnJzY1lrVjI3cEFpa2lNR2g2bVNWRENJZUFMN1U4b1NPQndPNERVVmN5Um5SS1oyMDhZVWU1aDdBM1pkZXczdEdsZlJ4MGJseERVV0x1T05RVzJPZiswZXVLWTB4RUpSd2ZVNXZlS3lCbzQ5TmVrUTdZd1h2aVFSbm1aOEZuVzdoWWRsdm5wYUJudHJ1Rm45MDgrTlZtQzB0Z2gvcGR4dU9HRG9oVEFUN09paGx2N0hDMG01c3NQU2JCb3JvWkN0QzdGZ2xpa1BCMVpmbWkvT25hUURBQUE9In0= -->
-<div data-pagedtable="false">
-<script data-pagedtable-source type="application/json">
-{"columns":[{"label":["Maternal Estriol and Child EED Biomarkers"],"name":[1],"type":["chr"],"align":["left"]},{"label":["Outcome"],"name":[2],"type":["chr"],"align":["left"]},{"label":["N"],"name":[3],"type":["chr"],"align":["left"]},{"label":["25th Percentile"],"name":[4],"type":["chr"],"align":["left"]},{"label":["75th Percentile"],"name":[5],"type":["chr"],"align":["left"]},{"label":["Outcome, 75th Percentile v. 25th Percentile"],"name":[6],"type":["chr"],"align":["left"]},{"label":[" "],"name":[7],"type":["chr"],"align":["left"]},{"label":[" "],"name":[8],"type":["chr"],"align":["left"]},{"label":[" "],"name":[9],"type":["chr"],"align":["left"]}],"data":[{"1":"","2":"","3":"","4":"","5":"","6":"Adjusted","7":"","8":"","9":""},{"1":"","2":"","3":"","4":"","5":"","6":"Predicted Outcome at 25th Percentile","7":"Predicted Outcome at 75th Percentile","8":"Coefficient (95% CI)","9":"P-value"}],"options":{"columns":{"min":{},"max":[10],"total":[9]},"rows":{"min":[10],"max":[10],"total":[2]},"pages":{}}}
-  </script>
-</div>
-<!-- rnb-frame-end -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxudGJsM2ZsZXggPC0gZ3Jvd3RoX3RibF9mbGV4KFwiTWF0ZXJuYWwgRXN0cmlvbCBhbmQgRUVEXCIsIGV4cG9fdmFyLCBvdXRfdmFyLCBleHBvc3VyZSwgb3V0Y29tZSwgSDMsIEgzYWRqLCBULCAxLjEsIDEuNClcbnRibDNzdXBwIDwtIGdyb3d0aF90YmwoXCJNYXRlcm5hbCBFc3RyaW9sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1wiLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgzLCBIM2FkailcbnRibDNmbGV4c3VwcCA8LSBncm93dGhfdGJsX2ZsZXgoXCJNYXRlcm5hbCBFc3RyaW9sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1wiLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgzLCBIM2FkailcbiBcblxuYGBgIn0= -->
-<pre class="r"><code>tbl3flex &lt;- growth_tbl_flex(&quot;Maternal Estriol and EED&quot;, expo_var, out_var, exposure, outcome, H3, H3adj, T, 1.1, 1.4)
-tbl3supp &lt;- growth_tbl(&quot;Maternal Estriol and Child EED Biomarkers&quot;, expo_var, out_var, exposure, outcome, H3, H3adj)
-tbl3flexsupp &lt;- growth_tbl_flex(&quot;Maternal Estriol and Child EED Biomarkers&quot;, expo_var, out_var, exposure, outcome, H3, H3adj)
+tbl3 &lt;- growth_tbl(\Maternal Estriol and Child EED Biomarkers\, expo_var, out_var, exposure, outcome, H3, H3adj, T)</code></pre>
+<pre><code>
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1mcmFtZS1iZWdpbiBleUp0WlhSaFpHRjBZU0k2ZXlKamJHRnpjMlZ6SWpwYkltUmhkR0V1ZEdGaWJHVWlMQ0prWVhSaExtWnlZVzFsSWwwc0ltNXliM2NpT2pJc0ltNWpiMndpT2prc0luTjFiVzFoY25raU9uc2lSR1Z6WTNKcGNIUnBiMjRpT2lKa2RDQmJNaUREbHlBNVhTSjlmU3dpY21SbUlqb2lTRFJ6U1VGQlFVRkJRVUZCUVRoV1UxaFZka1JOUWxST2RYUmhOWGR1VTJkUWVVRlFRMjQyTVUxSFZrMUlOMWRpTkVsTk5sSkhSM1p6WXpGaldFcGhUVTVLTUNzcmMzUllNSHBpUW10VWJuZDZWVXhVWlRnck9UbDZVVFZLTUM4NU1GbFZMemhuUlVGa1pVUlhNV1Z4Y0VWSVozWjZOMlpDU2xGRGRXODFTV0ZqUlVkNkswZzJjVGh3TkV0cGNWTjBXSE5qVlRSRkwzZFFOVmgwTml0Uk9WTjVWazlrU0RSM1JrUm5hSE5SVEdkWmVWcHFVSE5OVVZOWWFtVnNVazAwZUVOTVIxUkNTMHRPTjBndlVIUjZOekl2UWl0NFVFWTBWRWRMYVRKMVJGSldabU5SVW01bVNHMDFiMkozTWtOQ1lVbFpkRzlhZFVObU5GRk5lbGhEY1d0c1dYZ3JTMWRYVUUwcldGWnhUVmhWTlZOdGJYUXlRV1p2U1d0RGMyUkRlbVIyZEdoeVRtUnRiR2xDU2k5a1NWbHpSVkZvVWtWWWEzRlRZMUZ6VVZOSFJUQkpWR1ZDWnpCSll6Tm9UU3RSYlVkTFVtMXNNWEpXWTNod1NHNVRkMkVyZFhKWlZuVTFRMm8zVmt4SFpUSnpia0ZTY21wdE1UZDJMMHRTWWtKV1lXWkROVXBLZVhCbmVuSkdZbVpWYzJaWGNrTkJkRzlhU3pSU1NtZHVhVk56VjI1Uk5sSlJhV3gyV0hGaFpXNVpWMWx0WWpGVUwyUllTRTQxYlcxelRITjZaa042U1ZrNWFXdzBlREZqYlU5amNsVXdTVXAzVEhkeFVuaFROa1p3UzB4c1JYQnpLMUJQVkZaSlpWUnBkeTlCV2xKdmVFTkZjRkZOUVVGQlBUMGlmUT09IC0tPlxuXG48ZGl2IGRhdGEtcGFnZWR0YWJsZT1cImZhbHNlXCI+XG4gIDxzY3JpcHQgZGF0YS1wYWdlZHRhYmxlLXNvdXJjZSB0eXBlPVwiYXBwbGljYXRpb24vanNvblwiPlxue1wiY29sdW1uc1wiOlt7XCJsYWJlbFwiOltcIk1hdGVybmFsIENvcnRpc29sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1wiXSxcIm5hbWVcIjpbMV0sXCJ0eXBlXCI6W1wiY2hyXCJdLFwiYWxpZ25cIjpbXCJsZWZ0XCJdfSx7XCJsYWJlbFwiOltcIk91dGNvbWVcIl0sXCJuYW1lXCI6WzJdLFwidHlwZVwiOltcImNoclwiXSxcImFsaWduXCI6W1wibGVmdFwiXX0se1wibGFiZWxcIjpbXCJOXCJdLFwibmFtZVwiOlszXSxcInR5cGVcIjpbXCJjaHJcIl0sXCJhbGlnblwiOltcImxlZnRcIl19LHtcImxhYmVsXCI6W1wiMjV0aCBQZXJjZW50aWxlXCJdLFwibmFtZVwiOls0XSxcInR5cGVcIjpbXCJjaHJcIl0sXCJhbGlnblwiOltcImxlZnRcIl19LHtcImxhYmVsXCI6W1wiNzV0aCBQZXJjZW50aWxlXCJdLFwibmFtZVwiOls1XSxcInR5cGVcIjpbXCJjaHJcIl0sXCJhbGlnblwiOltcImxlZnRcIl19LHtcImxhYmVsXCI6W1wiT3V0Y29tZSwgNzV0aCBQZXJjZW50aWxlIHYuIDI1dGggUGVyY2VudGlsZVwiXSxcIm5hbWVcIjpbNl0sXCJ0eXBlXCI6W1wiY2hyXCJdLFwiYWxpZ25cIjpbXCJsZWZ0XCJdfSx7XCJsYWJlbFwiOltcIiBcIl0sXCJuYW1lXCI6WzddLFwidHlwZVwiOltcImNoclwiXSxcImFsaWduXCI6W1wibGVmdFwiXX0se1wibGFiZWxcIjpbXCIgXCJdLFwibmFtZVwiOls4XSxcInR5cGVcIjpbXCJjaHJcIl0sXCJhbGlnblwiOltcImxlZnRcIl19LHtcImxhYmVsXCI6W1wiIFwiXSxcIm5hbWVcIjpbOV0sXCJ0eXBlXCI6W1wiY2hyXCJdLFwiYWxpZ25cIjpbXCJsZWZ0XCJdfV0sXCJkYXRhXCI6W3tcIjFcIjpcIlwiLFwiMlwiOlwiXCIsXCIzXCI6XCJcIixcIjRcIjpcIlwiLFwiNVwiOlwiXCIsXCI2XCI6XCJBZGp1c3RlZFwiLFwiN1wiOlwiXCIsXCI4XCI6XCJcIixcIjlcIjpcIlwifSx7XCIxXCI6XCJcIixcIjJcIjpcIlwiLFwiM1wiOlwiXCIsXCI0XCI6XCJcIixcIjVcIjpcIlwiLFwiNlwiOlwiUHJlZGljdGVkIE91dGNvbWUgYXQgMjV0aCBQZXJjZW50aWxlXCIsXCI3XCI6XCJQcmVkaWN0ZWQgT3V0Y29tZSBhdCA3NXRoIFBlcmNlbnRpbGVcIixcIjhcIjpcIkNvZWZmaWNpZW50ICg5NSUgQ0kpXCIsXCI5XCI6XCJQLXZhbHVlXCJ9XSxcIm9wdGlvbnNcIjp7XCJjb2x1bW5zXCI6e1wibWluXCI6e30sXCJtYXhcIjpbMTBdLFwidG90YWxcIjpbOV19LFwicm93c1wiOntcIm1pblwiOlsxMF0sXCJtYXhcIjpbMTBdLFwidG90YWxcIjpbMl19LFwicGFnZXNcIjp7fX19XG4gIDxcL3NjcmlwdD5cbjxcL2Rpdj5cblxuPCEtLSBybmItZnJhbWUtZW5kIC0tPlxuIn0= --&gt;
+
+
+&lt;!-- rnb-frame-begin eyJtZXRhZGF0YSI6eyJjbGFzc2VzIjpbImRhdGEudGFibGUiLCJkYXRhLmZyYW1lIl0sIm5yb3ciOjIsIm5jb2wiOjksInN1bW1hcnkiOnsiRGVzY3JpcHRpb24iOiJkdCBbMiDDlyA5XSJ9fSwicmRmIjoiSDRzSUFBQUFBQUFBQThWU1hVdkRNQlROdXRhNXduU2dQeUFQQ242MU1HVk1IN1diNElNNlJHR3ZzYzFjWEphTU5KMCsrc3RYMHpiQmtUbnd6VUxUZTgrOTl6UTVKMC85MFlVLzhnRUFkZURXMWVxcEVIZ3Z6N2ZCSlFDdW81SWFjRUd6K0g2cThwNEtpcVN0WHNjVTRFL3dQNVh0NitROVN5Vk9kSDR3RkRnaHNRTGdZeVpqUHNNUVNYamVsUk00eENMR1RCS0tON0gvUHR6NzIvQit4UEY0VEdLaTJ1RFJWZmNRUm5mSG01b2J3MkNCYUlZdG9adUNmNFFNelhDcWtsWXgrS1dXUE0rWFZxTVhVNVNtbXQyQWZvSWtDc2RDemR2dGhyTmRtbGlCSi9kSVlzRVFoUkVYa3FTY1FzUVNHRTBJVGVCZzBJYzNoTStRbUdLUm1sMXJWY3hwSG5Td2ErdXJZVnU1Q2o3VkxHZTJzbkFScmptMTd2L0tSYkJWYWZDNUpKeXBnenJGYmZVc2ZXckNBdG9aSzRSSmduaVNzV25RNlJRaWx2WHFhZW5ZV1ltYjFUL2RYSE41bW1zTHN6ZkN6SVk5aWw0eDFjbU9jclUwSUp3THdxUnhTNkZwS0xsRXBzK1BPVFZJZVRpdy9BWlJveENFcFFNQUFBPT0ifQ== --&gt;
+
+&lt;div data-pagedtable=&quot;false&quot;&gt;
+  &lt;script data-pagedtable-source type=&quot;application/json&quot;&gt;
+{&quot;columns&quot;:[{&quot;label&quot;:[&quot;Maternal Cortisol and Child EED Biomarkers&quot;],&quot;name&quot;:[1],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot;Outcome&quot;],&quot;name&quot;:[2],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot;N&quot;],&quot;name&quot;:[3],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot;25th Percentile&quot;],&quot;name&quot;:[4],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot;75th Percentile&quot;],&quot;name&quot;:[5],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot;Outcome, 75th Percentile v. 25th Percentile&quot;],&quot;name&quot;:[6],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot; &quot;],&quot;name&quot;:[7],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot; &quot;],&quot;name&quot;:[8],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot; &quot;],&quot;name&quot;:[9],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]}],&quot;data&quot;:[{&quot;1&quot;:&quot;&quot;,&quot;2&quot;:&quot;&quot;,&quot;3&quot;:&quot;&quot;,&quot;4&quot;:&quot;&quot;,&quot;5&quot;:&quot;&quot;,&quot;6&quot;:&quot;Adjusted&quot;,&quot;7&quot;:&quot;&quot;,&quot;8&quot;:&quot;&quot;,&quot;9&quot;:&quot;&quot;},{&quot;1&quot;:&quot;&quot;,&quot;2&quot;:&quot;&quot;,&quot;3&quot;:&quot;&quot;,&quot;4&quot;:&quot;&quot;,&quot;5&quot;:&quot;&quot;,&quot;6&quot;:&quot;Predicted Outcome at 25th Percentile&quot;,&quot;7&quot;:&quot;Predicted Outcome at 75th Percentile&quot;,&quot;8&quot;:&quot;Coefficient (95% CI)&quot;,&quot;9&quot;:&quot;P-value&quot;}],&quot;options&quot;:{&quot;columns&quot;:{&quot;min&quot;:{},&quot;max&quot;:[10],&quot;total&quot;:[9]},&quot;rows&quot;:{&quot;min&quot;:[10],&quot;max&quot;:[10],&quot;total&quot;:[2]},&quot;pages&quot;:{}}}
+  &lt;/script&gt;
+&lt;/div&gt;
+
+&lt;!-- rnb-frame-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dWRHSnNNMlpzWlhnZ1BDMGdaM0p2ZDNSb1gzUmliRjltYkdWNEtGeGNUV0YwWlhKdVlXd2dSWE4wY21sdmJDQmhibVFnUlVWRVhGd3NJR1Y0Y0c5ZmRtRnlMQ0J2ZFhSZmRtRnlMQ0JsZUhCdmMzVnlaU3dnYjNWMFkyOXRaU3dnU0RNc0lFZ3pZV1JxTENCVUxDQXhMakVzSURFdU5DbGNiblJpYkROemRYQndJRHd0SUdkeWIzZDBhRjkwWW13b1hGeE5ZWFJsY201aGJDQkZjM1J5YVc5c0lHRnVaQ0JEYUdsc1pDQkZSVVFnUW1sdmJXRnlhMlZ5YzF4Y0xDQmxlSEJ2WDNaaGNpd2diM1YwWDNaaGNpd2daWGh3YjNOMWNtVXNJRzkxZEdOdmJXVXNJRWd6TENCSU0yRmthaWxjYm5SaWJETm1iR1Y0YzNWd2NDQThMU0JuY205M2RHaGZkR0pzWDJac1pYZ29YRnhOWVhSbGNtNWhiQ0JGYzNSeWFXOXNJR0Z1WkNCRGFHbHNaQ0JGUlVRZ1FtbHZiV0Z5YTJWeWMxeGNMQ0JsZUhCdlgzWmhjaXdnYjNWMFgzWmhjaXdnWlhod2IzTjFjbVVzSUc5MWRHTnZiV1VzSUVnekxDQklNMkZrYWlsY2JpQmNibHh1WUdCZ1hHNWdZR0FpZlE9PSAtLT5cblxuYGBgclxuYGBgclxudGJsM2ZsZXggPC0gZ3Jvd3RoX3RibF9mbGV4KFxcTWF0ZXJuYWwgRXN0cmlvbCBhbmQgRUVEXFwsIGV4cG9fdmFyLCBvdXRfdmFyLCBleHBvc3VyZSwgb3V0Y29tZSwgSDMsIEgzYWRqLCBULCAxLjEsIDEuNClcbnRibDNzdXBwIDwtIGdyb3d0aF90YmwoXFxNYXRlcm5hbCBFc3RyaW9sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1xcLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgzLCBIM2FkailcbnRibDNmbGV4c3VwcCA8LSBncm93dGhfdGJsX2ZsZXgoXFxNYXRlcm5hbCBFc3RyaW9sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1xcLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgzLCBIM2FkailcbiBcblxuYGBgXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxudGJsM2ZsZXggPC0gZ3Jvd3RoX3RibF9mbGV4KFxcTWF0ZXJuYWwgRXN0cmlvbCBhbmQgRUVEXFwsIGV4cG9fdmFyLCBvdXRfdmFyLCBleHBvc3VyZSwgb3V0Y29tZSwgSDMsIEgzYWRqLCBULCAxLjEsIDEuNClcbnRibDNzdXBwIDwtIGdyb3d0aF90YmwoXFxNYXRlcm5hbCBFc3RyaW9sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1xcLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgzLCBIM2FkailcbnRibDNmbGV4c3VwcCA8LSBncm93dGhfdGJsX2ZsZXgoXFxNYXRlcm5hbCBFc3RyaW9sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1xcLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgzLCBIM2FkailcbiBcblxuYGBgXG5gYGAifQ== --&gt;
+
+```r
+```r
+tbl3flex &lt;- growth_tbl_flex(\Maternal Estriol and EED\, expo_var, out_var, exposure, outcome, H3, H3adj, T, 1.1, 1.4)
+tbl3supp &lt;- growth_tbl(\Maternal Estriol and Child EED Biomarkers\, expo_var, out_var, exposure, outcome, H3, H3adj)
+tbl3flexsupp &lt;- growth_tbl_flex(\Maternal Estriol and Child EED Biomarkers\, expo_var, out_var, exposure, outcome, H3, H3adj)
  
 </code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-chunk-end -->
-<!-- rnb-text-begin -->
-<!-- rnb-text-end -->
-<!-- rnb-chunk-begin -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuIyMjIyBTQVZFIFRBQkxFUyAjIyMjXG5cbndyaXRlLmNzdih0YmwxLCAnL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3RhYmxlcy9tYWluL3ByZWduYW5jeS1lZWQtdGFibGUxLmNzdicpXG53cml0ZS5jc3YodGJsMXN1cHAsICcvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvdGFibGVzL3N1cHBsZW1lbnRhcnkvZWVkLXN1cHB0YWJsZTEuY3N2JylcblxuXG4jIyMjIFNBVkUgVEFCTEVTICMjIyNcblxud3JpdGUuY3N2KHRibDMsJy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC90YWJsZXMvbWFpbi9wcmVnbmFuY3ktZWVkLXRhYmxlMy5jc3YnKVxud3JpdGUuY3N2KHRibDNzdXBwLCAnL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3RhYmxlcy9zdXBwbGVtZW50YXJ5L2VlZC1zdXBwdGFibGUzLmNzdicpXG5cbnNhdmVfYXNfZG9jeChcIlRhYmxlIDE6IE1hdGVybmFsIENvcnRpc29sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1wiID0gdGJsMWZsZXgsIFwiVGFibGUgMzogTWF0ZXJuYWwgRXN0cmlvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnNcIiA9IHRibDNmbGV4LFxuICAgICAgICAgICAgIHBhdGg9Jy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC90YWJsZXMvcHJlZ25hbmN5LWVlZC5kb2N4JywgcHJfc2VjdGlvbiA9IHNlY3RfcHJvcGVydGllcykgXG5cbnNhdmVfYXNfZG9jeChcIlRhYmxlIFMxOiBNYXRlcm5hbCBDb3J0aXNvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnNcIiA9IHRibDFmbGV4c3VwcCwgXCJUYWJsZSBTMzogTWF0ZXJuYWwgRXN0cmlvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnNcIiA9IHRibDNmbGV4c3VwcCxcbiAgICAgICAgICAgICAgcGF0aD0nL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3RhYmxlcy9wcmVnbmFuY3ktZWVkLXN1cHBsZW1lbnRhcnkuZG9jeCcsIHByX3NlY3Rpb24gPSBzZWN0X3Byb3BlcnRpZXMpIFxuXG4gICAgICAgICAgICAgXG5cbmBgYCJ9 -->
-<pre class="r"><code>#### SAVE TABLES ####
+<pre><code>
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1mcmFtZS1iZWdpbiBleUp0WlhSaFpHRjBZU0k2ZXlKamJHRnpjMlZ6SWpwYkltUmhkR0V1ZEdGaWJHVWlMQ0prWVhSaExtWnlZVzFsSWwwc0ltNXliM2NpT2pJc0ltNWpiMndpT2prc0luTjFiVzFoY25raU9uc2lSR1Z6WTNKcGNIUnBiMjRpT2lKa2RDQmJNaUREbHlBNVhTSjlmU3dpY21SbUlqb2lTRFJ6U1VGQlFVRkJRVUZCUVRoV1V6QlZja1JOUWxST2RYUmhOWGR1VTJkSU5VRklRbGxsTWsxSFYyOXFOM0JPT0VWRlpHOXlSRmh0UjFsMVRHdDBSMjFyTkdZdlpreFdkRVV4ZDFwQmNTdFhWMmcyTjNKdU0yNXBZbTQxYmtWM1VHZDJTRWxSUTJkRWRuazJXR2ROVGxGbVJEaGtRazVrUVU5Q04wOXhaMEpJZWxOTU56UmtUemN5YkZGQ1J6TTVaV3BaUW5ZNFNDOWFUR0YyYTNKamMxWlRVWGc0WTBaSmEyOVNhVlJqUTBoVVIwVjRTbmhCY0dWT2NGUlZlbWRwUldoUGRVdERUeTl4Wmk5alpsQTJNelYyTWl0SlNrMUtlRlpUV0hkaFVFd3phVWh6TXpOYUswc3lOazF2YVZacFIxaEhUV0pyY25oSWJrMHdTalpyVDFkcldHcHdNVGQ1VUVZNE5XaFJSbTFMUlRKT2RXbFlSRUpEYTFWVU5sUjFaRGgxZEZweWMyTlphMVl5TjNCQmFXdHBUVWRvTm0xVFZrUkRTV1ZCVERkVk9HOVRUMEozVHpSRVZWWmplVkp1VWt0YU1qQTRXVlZsTldnM1FUTmFaR1YzTTNSSGJHWlNlREJpYkhoRVZWZE1kVTlPVVZjeVQyWXJNR1YxUzFrd2VFVktVbmRtVlRWMlpVdDVRbTgwT1U1bGExRTNXWGRZZG1sUlVtNXRXamhHYmxjM2FGbGtiSFp1Y0dGQ2JuUnlkVVp1T1RBNEswNVdiVU13ZEdkb0wzQmtlSFZQUjBSdmFGUkJWRGRQYVdoc2RqZElRekJ0TlhOelVGTmlRbTl5YjFwRGRFTTNSbWRzYVd0UVFqRmFabTFwTDA5dVlWRkVRVUZCUFNKOSAtLT5cblxuPGRpdiBkYXRhLXBhZ2VkdGFibGU9XCJmYWxzZVwiPlxuICA8c2NyaXB0IGRhdGEtcGFnZWR0YWJsZS1zb3VyY2UgdHlwZT1cImFwcGxpY2F0aW9uL2pzb25cIj5cbntcImNvbHVtbnNcIjpbe1wibGFiZWxcIjpbXCJNYXRlcm5hbCBFc3RyaW9sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1wiXSxcIm5hbWVcIjpbMV0sXCJ0eXBlXCI6W1wiY2hyXCJdLFwiYWxpZ25cIjpbXCJsZWZ0XCJdfSx7XCJsYWJlbFwiOltcIk91dGNvbWVcIl0sXCJuYW1lXCI6WzJdLFwidHlwZVwiOltcImNoclwiXSxcImFsaWduXCI6W1wibGVmdFwiXX0se1wibGFiZWxcIjpbXCJOXCJdLFwibmFtZVwiOlszXSxcInR5cGVcIjpbXCJjaHJcIl0sXCJhbGlnblwiOltcImxlZnRcIl19LHtcImxhYmVsXCI6W1wiMjV0aCBQZXJjZW50aWxlXCJdLFwibmFtZVwiOls0XSxcInR5cGVcIjpbXCJjaHJcIl0sXCJhbGlnblwiOltcImxlZnRcIl19LHtcImxhYmVsXCI6W1wiNzV0aCBQZXJjZW50aWxlXCJdLFwibmFtZVwiOls1XSxcInR5cGVcIjpbXCJjaHJcIl0sXCJhbGlnblwiOltcImxlZnRcIl19LHtcImxhYmVsXCI6W1wiT3V0Y29tZSwgNzV0aCBQZXJjZW50aWxlIHYuIDI1dGggUGVyY2VudGlsZVwiXSxcIm5hbWVcIjpbNl0sXCJ0eXBlXCI6W1wiY2hyXCJdLFwiYWxpZ25cIjpbXCJsZWZ0XCJdfSx7XCJsYWJlbFwiOltcIiBcIl0sXCJuYW1lXCI6WzddLFwidHlwZVwiOltcImNoclwiXSxcImFsaWduXCI6W1wibGVmdFwiXX0se1wibGFiZWxcIjpbXCIgXCJdLFwibmFtZVwiOls4XSxcInR5cGVcIjpbXCJjaHJcIl0sXCJhbGlnblwiOltcImxlZnRcIl19LHtcImxhYmVsXCI6W1wiIFwiXSxcIm5hbWVcIjpbOV0sXCJ0eXBlXCI6W1wiY2hyXCJdLFwiYWxpZ25cIjpbXCJsZWZ0XCJdfV0sXCJkYXRhXCI6W3tcIjFcIjpcIlwiLFwiMlwiOlwiXCIsXCIzXCI6XCJcIixcIjRcIjpcIlwiLFwiNVwiOlwiXCIsXCI2XCI6XCJBZGp1c3RlZFwiLFwiN1wiOlwiXCIsXCI4XCI6XCJcIixcIjlcIjpcIlwifSx7XCIxXCI6XCJcIixcIjJcIjpcIlwiLFwiM1wiOlwiXCIsXCI0XCI6XCJcIixcIjVcIjpcIlwiLFwiNlwiOlwiUHJlZGljdGVkIE91dGNvbWUgYXQgMjV0aCBQZXJjZW50aWxlXCIsXCI3XCI6XCJQcmVkaWN0ZWQgT3V0Y29tZSBhdCA3NXRoIFBlcmNlbnRpbGVcIixcIjhcIjpcIkNvZWZmaWNpZW50ICg5NSUgQ0kpXCIsXCI5XCI6XCJQLXZhbHVlXCJ9XSxcIm9wdGlvbnNcIjp7XCJjb2x1bW5zXCI6e1wibWluXCI6e30sXCJtYXhcIjpbMTBdLFwidG90YWxcIjpbOV19LFwicm93c1wiOntcIm1pblwiOlsxMF0sXCJtYXhcIjpbMTBdLFwidG90YWxcIjpbMl19LFwicGFnZXNcIjp7fX19XG4gIDxcL3NjcmlwdD5cbjxcL2Rpdj5cblxuPCEtLSBybmItZnJhbWUtZW5kIC0tPlxuIn0= --&gt;
+
+
+&lt;!-- rnb-frame-begin eyJtZXRhZGF0YSI6eyJjbGFzc2VzIjpbImRhdGEudGFibGUiLCJkYXRhLmZyYW1lIl0sIm5yb3ciOjIsIm5jb2wiOjksInN1bW1hcnkiOnsiRGVzY3JpcHRpb24iOiJkdCBbMiDDlyA5XSJ9fSwicmRmIjoiSDRzSUFBQUFBQUFBQThWUzBVckRNQlROdXRhNXduU2dINUFIQlllMk1HV29qN3BOOEVFZG9yRFhtR1l1TGt0R21rNGYvZkxWdEUxd1pBcStXV2g2N3JuM25pYm41bkV3UGd2SElRQ2dEdnk2WGdNTlFmRDhkQk5kQU9CN09xZ0JIelNMNzRkTzcybFFCRzM5ZWpZQnY4SC9aTGF2a3Jjc1ZTUXg4Y0ZJa29SaVRjQ0hUR0V4SnhBcGVOcFRVemdpRWhPdUtDTy9xZi9jZlA2MzV2MitJSk1KeFZTWHdhUEwzaUhzMzNaK0syNk1vaVZpR1hHTWJrcnhIbk0wSjZrT1drWGpwMTd5UEY4NWhRRm1LRTJOdWlYREJDa1VUNlR1ZDh1dFpyc2NZa1YyN3BBaWtpTUdoNm1TVkRDSWVBTDdVOG9TT0J3TzREVVZjeVJuUktaMjA4WVVlNWg3QTNaZGV3M3RHbGZSeDBibHhEVVdMdU9OUVcyT2YrMGV1S1kweEVKUndmVTV2ZUt5Qm80OU5la1E3WXdYdmlRUm5tWjhGblc3aFlkbHZucGFCbnRydUZuOTA4K05WbUMwdGdoL3BkeHVPR0RvaFRBVDdPaWhsdjdIQzBtNXNzUFNiQm9yb1pDdEM3RmdsaWtQQjFaZm1pL09uYVFEQUFBPSJ9 --&gt;
+
+&lt;div data-pagedtable=&quot;false&quot;&gt;
+  &lt;script data-pagedtable-source type=&quot;application/json&quot;&gt;
+{&quot;columns&quot;:[{&quot;label&quot;:[&quot;Maternal Estriol and Child EED Biomarkers&quot;],&quot;name&quot;:[1],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot;Outcome&quot;],&quot;name&quot;:[2],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot;N&quot;],&quot;name&quot;:[3],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot;25th Percentile&quot;],&quot;name&quot;:[4],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot;75th Percentile&quot;],&quot;name&quot;:[5],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot;Outcome, 75th Percentile v. 25th Percentile&quot;],&quot;name&quot;:[6],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot; &quot;],&quot;name&quot;:[7],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot; &quot;],&quot;name&quot;:[8],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]},{&quot;label&quot;:[&quot; &quot;],&quot;name&quot;:[9],&quot;type&quot;:[&quot;chr&quot;],&quot;align&quot;:[&quot;left&quot;]}],&quot;data&quot;:[{&quot;1&quot;:&quot;&quot;,&quot;2&quot;:&quot;&quot;,&quot;3&quot;:&quot;&quot;,&quot;4&quot;:&quot;&quot;,&quot;5&quot;:&quot;&quot;,&quot;6&quot;:&quot;Adjusted&quot;,&quot;7&quot;:&quot;&quot;,&quot;8&quot;:&quot;&quot;,&quot;9&quot;:&quot;&quot;},{&quot;1&quot;:&quot;&quot;,&quot;2&quot;:&quot;&quot;,&quot;3&quot;:&quot;&quot;,&quot;4&quot;:&quot;&quot;,&quot;5&quot;:&quot;&quot;,&quot;6&quot;:&quot;Predicted Outcome at 25th Percentile&quot;,&quot;7&quot;:&quot;Predicted Outcome at 75th Percentile&quot;,&quot;8&quot;:&quot;Coefficient (95% CI)&quot;,&quot;9&quot;:&quot;P-value&quot;}],&quot;options&quot;:{&quot;columns&quot;:{&quot;min&quot;:{},&quot;max&quot;:[10],&quot;total&quot;:[9]},&quot;rows&quot;:{&quot;min&quot;:[10],&quot;max&quot;:[10],&quot;total&quot;:[2]},&quot;pages&quot;:{}}}
+  &lt;/script&gt;
+&lt;/div&gt;
+
+&lt;!-- rnb-frame-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-chunk-end --&gt;
+
+
+&lt;!-- rnb-text-begin --&gt;
+
+
+
+
+&lt;!-- rnb-text-end --&gt;
+
+
+&lt;!-- rnb-chunk-begin --&gt;
+
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dUl5TWpJeUJUUVZaRklGUkJRa3hGVXlBakl5TWpYRzVjYm5keWFYUmxMbU56ZGloMFltd3hMQ0FuTDFWelpYSnpMM2hwWVc1emFHVnVaM2xoYmk5d2NtVm5ibUZ1WTNrdFpXVmtMM1JoWW14bGN5OXRZV2x1TDNCeVpXZHVZVzVqZVMxbFpXUXRkR0ZpYkdVeExtTnpkaWNwWEc1M2NtbDBaUzVqYzNZb2RHSnNNWE4xY0hBc0lDY3ZWWE5sY25NdmVHbGhibk5vWlc1bmVXRnVMM0J5WldkdVlXNWplUzFsWldRdmRHRmliR1Z6TDNOMWNIQnNaVzFsYm5SaGNua3ZaV1ZrTFhOMWNIQjBZV0pzWlRFdVkzTjJKeWxjYmx4dVhHNGpJeU1qSUZOQlZrVWdWRUZDVEVWVElDTWpJeU5jYmx4dWQzSnBkR1V1WTNOMktIUmliRE1zSnk5VmMyVnljeTk0YVdGdWMyaGxibWQ1WVc0dmNISmxaMjVoYm1ONUxXVmxaQzkwWVdKc1pYTXZiV0ZwYmk5d2NtVm5ibUZ1WTNrdFpXVmtMWFJoWW14bE15NWpjM1luS1Z4dWQzSnBkR1V1WTNOMktIUmliRE56ZFhCd0xDQW5MMVZ6WlhKekwzaHBZVzV6YUdWdVozbGhiaTl3Y21WbmJtRnVZM2t0WldWa0wzUmhZbXhsY3k5emRYQndiR1Z0Wlc1MFlYSjVMMlZsWkMxemRYQndkR0ZpYkdVekxtTnpkaWNwWEc1Y2JuTmhkbVZmWVhOZlpHOWplQ2hjWEZSaFlteGxJREU2SUUxaGRHVnlibUZzSUVOdmNuUnBjMjlzSUdGdVpDQkRhR2xzWkNCRlJVUWdRbWx2YldGeWEyVnljMXhjSUQwZ2RHSnNNV1pzWlhnc0lGeGNWR0ZpYkdVZ016b2dUV0YwWlhKdVlXd2dSWE4wY21sdmJDQmhibVFnUTJocGJHUWdSVVZFSUVKcGIyMWhjbXRsY25OY1hDQTlJSFJpYkRObWJHVjRMRnh1SUNBZ0lDQWdJQ0FnSUNBZ0lIQmhkR2c5Snk5VmMyVnljeTk0YVdGdWMyaGxibWQ1WVc0dmNISmxaMjVoYm1ONUxXVmxaQzkwWVdKc1pYTXZjSEpsWjI1aGJtTjVMV1ZsWkM1a2IyTjRKeXdnY0hKZmMyVmpkR2x2YmlBOUlITmxZM1JmY0hKdmNHVnlkR2xsY3lrZ1hHNWNibk5oZG1WZllYTmZaRzlqZUNoY1hGUmhZbXhsSUZNeE9pQk5ZWFJsY201aGJDQkRiM0owYVhOdmJDQmhibVFnUTJocGJHUWdSVVZFSUVKcGIyMWhjbXRsY25OY1hDQTlJSFJpYkRGbWJHVjRjM1Z3Y0N3Z1hGeFVZV0pzWlNCVE16b2dUV0YwWlhKdVlXd2dSWE4wY21sdmJDQmhibVFnUTJocGJHUWdSVVZFSUVKcGIyMWhjbXRsY25OY1hDQTlJSFJpYkRObWJHVjRjM1Z3Y0N4Y2JpQWdJQ0FnSUNBZ0lDQWdJQ0FnY0dGMGFEMG5MMVZ6WlhKekwzaHBZVzV6YUdWdVozbGhiaTl3Y21WbmJtRnVZM2t0WldWa0wzUmhZbXhsY3k5d2NtVm5ibUZ1WTNrdFpXVmtMWE4xY0hCc1pXMWxiblJoY25rdVpHOWplQ2NzSUhCeVgzTmxZM1JwYjI0Z1BTQnpaV04wWDNCeWIzQmxjblJwWlhNcElGeHVYRzRnSUNBZ0lDQWdJQ0FnSUNBZ1hHNWNibUJnWUZ4dVlHQmdJbjA9IC0tPlxuXG5gYGByXG5gYGByXG4jIyMjIFNBVkUgVEFCTEVTICMjIyNcblxud3JpdGUuY3N2KHRibDEsICcvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvdGFibGVzL21haW4vcHJlZ25hbmN5LWVlZC10YWJsZTEuY3N2JylcbndyaXRlLmNzdih0Ymwxc3VwcCwgJy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC90YWJsZXMvc3VwcGxlbWVudGFyeS9lZWQtc3VwcHRhYmxlMS5jc3YnKVxuXG5cbiMjIyMgU0FWRSBUQUJMRVMgIyMjI1xuXG53cml0ZS5jc3YodGJsMywnL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3RhYmxlcy9tYWluL3ByZWduYW5jeS1lZWQtdGFibGUzLmNzdicpXG53cml0ZS5jc3YodGJsM3N1cHAsICcvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvdGFibGVzL3N1cHBsZW1lbnRhcnkvZWVkLXN1cHB0YWJsZTMuY3N2Jylcblxuc2F2ZV9hc19kb2N4KFxcVGFibGUgMTogTWF0ZXJuYWwgQ29ydGlzb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzXFwgPSB0YmwxZmxleCwgXFxUYWJsZSAzOiBNYXRlcm5hbCBFc3RyaW9sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1xcID0gdGJsM2ZsZXgsXG4gICAgICAgICAgICAgcGF0aD0nL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3RhYmxlcy9wcmVnbmFuY3ktZWVkLmRvY3gnLCBwcl9zZWN0aW9uID0gc2VjdF9wcm9wZXJ0aWVzKSBcblxuc2F2ZV9hc19kb2N4KFxcVGFibGUgUzE6IE1hdGVybmFsIENvcnRpc29sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1xcID0gdGJsMWZsZXhzdXBwLCBcXFRhYmxlIFMzOiBNYXRlcm5hbCBFc3RyaW9sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1xcID0gdGJsM2ZsZXhzdXBwLFxuICAgICAgICAgICAgICBwYXRoPScvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvdGFibGVzL3ByZWduYW5jeS1lZWQtc3VwcGxlbWVudGFyeS5kb2N4JywgcHJfc2VjdGlvbiA9IHNlY3RfcHJvcGVydGllcykgXG5cbiAgICAgICAgICAgICBcblxuYGBgXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxuIyMjIyBTQVZFIFRBQkxFUyAjIyMjXG5cbndyaXRlLmNzdih0YmwxLCAnL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3RhYmxlcy9tYWluL3ByZWduYW5jeS1lZWQtdGFibGUxLmNzdicpXG53cml0ZS5jc3YodGJsMXN1cHAsICcvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvdGFibGVzL3N1cHBsZW1lbnRhcnkvZWVkLXN1cHB0YWJsZTEuY3N2JylcblxuXG4jIyMjIFNBVkUgVEFCTEVTICMjIyNcblxud3JpdGUuY3N2KHRibDMsJy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC90YWJsZXMvbWFpbi9wcmVnbmFuY3ktZWVkLXRhYmxlMy5jc3YnKVxud3JpdGUuY3N2KHRibDNzdXBwLCAnL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3RhYmxlcy9zdXBwbGVtZW50YXJ5L2VlZC1zdXBwdGFibGUzLmNzdicpXG5cbnNhdmVfYXNfZG9jeChcXFRhYmxlIDE6IE1hdGVybmFsIENvcnRpc29sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2Vyc1xcID0gdGJsMWZsZXgsIFxcVGFibGUgMzogTWF0ZXJuYWwgRXN0cmlvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnNcXCA9IHRibDNmbGV4LFxuICAgICAgICAgICAgIHBhdGg9Jy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC90YWJsZXMvcHJlZ25hbmN5LWVlZC5kb2N4JywgcHJfc2VjdGlvbiA9IHNlY3RfcHJvcGVydGllcykgXG5cbnNhdmVfYXNfZG9jeChcXFRhYmxlIFMxOiBNYXRlcm5hbCBDb3J0aXNvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnNcXCA9IHRibDFmbGV4c3VwcCwgXFxUYWJsZSBTMzogTWF0ZXJuYWwgRXN0cmlvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnNcXCA9IHRibDNmbGV4c3VwcCxcbiAgICAgICAgICAgICAgcGF0aD0nL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3RhYmxlcy9wcmVnbmFuY3ktZWVkLXN1cHBsZW1lbnRhcnkuZG9jeCcsIHByX3NlY3Rpb24gPSBzZWN0X3Byb3BlcnRpZXMpIFxuXG4gICAgICAgICAgICAgXG5cbmBgYFxuYGBgIn0= --&gt;
+
+```r
+```r
+#### SAVE TABLES ####
 
 write.csv(tbl1, &#39;/Users/xianshengyan/pregnancy-eed/tables/main/pregnancy-eed-table1.csv&#39;)
 write.csv(tbl1supp, &#39;/Users/xianshengyan/pregnancy-eed/tables/supplementary/eed-supptable1.csv&#39;)
@@ -2019,20 +2216,22 @@ write.csv(tbl1supp, &#39;/Users/xianshengyan/pregnancy-eed/tables/supplementary/
 write.csv(tbl3,&#39;/Users/xianshengyan/pregnancy-eed/tables/main/pregnancy-eed-table3.csv&#39;)
 write.csv(tbl3supp, &#39;/Users/xianshengyan/pregnancy-eed/tables/supplementary/eed-supptable3.csv&#39;)
 
-save_as_docx(&quot;Table 1: Maternal Cortisol and Child EED Biomarkers&quot; = tbl1flex, &quot;Table 3: Maternal Estriol and Child EED Biomarkers&quot; = tbl3flex,
+save_as_docx(\Table 1: Maternal Cortisol and Child EED Biomarkers\ = tbl1flex, \Table 3: Maternal Estriol and Child EED Biomarkers\ = tbl3flex,
              path=&#39;/Users/xianshengyan/pregnancy-eed/tables/pregnancy-eed.docx&#39;, pr_section = sect_properties) 
 
-save_as_docx(&quot;Table S1: Maternal Cortisol and Child EED Biomarkers&quot; = tbl1flexsupp, &quot;Table S3: Maternal Estriol and Child EED Biomarkers&quot; = tbl3flexsupp,
+save_as_docx(\Table S1: Maternal Cortisol and Child EED Biomarkers\ = tbl1flexsupp, \Table S3: Maternal Estriol and Child EED Biomarkers\ = tbl3flexsupp,
               path=&#39;/Users/xianshengyan/pregnancy-eed/tables/pregnancy-eed-supplementary.docx&#39;, pr_section = sect_properties) 
 
              
 </code></pre>
+<p>```</p>
 <!-- rnb-source-end -->
+<!-- rnb-output-end -->
 <!-- rnb-chunk-end -->
 <!-- rnb-text-begin -->
 <!-- rnb-text-end -->
 
-<div id="rmd-source-code">LS0tCnRpdGxlOiAiUHJlZ25hbmN5LUVFRCB0YWJsZXMuUiIKb3V0cHV0OiBodG1sX25vdGVib29rCi0tLQoKYGBge3J9CnJtKGxpc3Q9bHMoKSkKCnJtKGxpc3Q9bHMoKSkKbGlicmFyeShib3hyKQpsaWJyYXJ5KGRwbHlyKQpsaWJyYXJ5KGdncGxvdDIpCmxpYnJhcnkoZ2djb3JycGxvdCkKbGlicmFyeShncmlkRXh0cmEpCgpsaWJyYXJ5KGRldnRvb2xzKQojaW5zdGFsbF9naXRodWIoImJlbi1hcm5vbGQvd2FzaGIiKQpsaWJyYXJ5KHRpZHl2ZXJzZSkKbGlicmFyeShoYXZlbikKbGlicmFyeSh3YXNoYikKbGlicmFyeSh0bWxlKQpsaWJyYXJ5KGZvcmVpZ24pCmxpYnJhcnkoZGF0YS50YWJsZSkKbGlicmFyeShkZXZ0b29scykKbGlicmFyeShrYWJsZUV4dHJhKQpsaWJyYXJ5KGhlcmUpCmxpYnJhcnkoYm94cikKbGlicmFyeShoZXJlKQoKc291cmNlKCJ0YWJsZS1mdW5jdGlvbnMuUiIpCmBgYAoKYGBge3J9CkgxIDwtIHJlYWRSRFMoJy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC9yZXN1bHRzL3VuYWRqdXN0ZWQvSDFfQkhfcmVzLlJEUycpCkgzIDwtIHJlYWRSRFMoJy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC9yZXN1bHRzL3VuYWRqdXN0ZWQvSDNfQkhfcmVzLlJEUycpCkgxYWRqIDwtIHJlYWRSRFMoJy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC9yZXN1bHRzL2FkanVzdGVkL0gxX0JIX2Fkal9yZXMuUkRTJykKSDNhZGogPC0gcmVhZFJEUygnL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3Jlc3VsdHMvYWRqdXN0ZWQvSDNfQkhfYWRqX3Jlcy5SRFMnKQoKZnVsbF9yZXMgPC0gcmJpbmQoSDEsIEgzKQpmdWxsX2Fkal9yZXMgPC0gcmJpbmQoSDFhZGosIEgzYWRqKQpgYGAKCmBgYHtyfQojIyMjIFRhYmxlIDEgUmVzdWx0cyAjIyMjCiMjIyBuYW1lOiBzdHJpbmcgbmFtZSBvZiBncm91cCBvZiBleHBvc3VyZXMKICAjIyMgZXhwb192YXI6IHZlY3RvciBvZiBzdHJpbmcgZXhwb3N1cmVzIHRvIGluY2x1ZGUgaW4gdGFibGUKICAjIyMgb3V0X3ZhcjogdmVjdG9yIG9mIHN0cmluZyBvdXRjb21lcyB0byBpbmNsdWRlIGluIHRhYmxlCiAgIyMjIGV4cG9zdXJlOiB2ZWN0b3Igb2Ygc3RyaW5nIGV4cG9zdXJlIHZhcmlhYmxlIG5hbWVzCiAgIyMjIG91dGNvbWU6IHZlY3RvciBvZiBzdHJpbmcgb3V0Y29tZSB2YXJpYWJsZSBuYW1lcwogICMjIyByZXN1bHRzOiBkYXRhIGZyYW1lIHdpdGggdW5hZGp1c3RlZCByZXN1bHRzCiAgIyMjIHJlc3VsdHNfYWRqOiBkYXRhIGZyYW1lIHdpdGggYWRqdXN0ZWQgcmVzdWx0cwogICMjIyBhZGpfb25seTogVCBvciBGIGlmIFQgd2lsbCBwcm9kdWNlIHRhYmxlIHdpdGggb25seSB0aGUgYWRqdXN0ZWQgcmVzdWx0cywgb3RoZXJ3aXNlIHdpbGwgZGlzcGxheSBhbGwgcmVzdWx0cyB0b2dldGhlcgogIAogICMjIyB0aGlzIGZ1bmN0aW9uIHByb2R1Y2VzIGEgdGFibGUgdGhhdCBjYW4gYmUgc2F2ZWQgYXMgYSBjc3YKCmV4cG9zdXJlIDwtIGMoImxuX3ByZWdfY29ydCIpIApvdXRjb21lIDwtIGMoImxuX0xfY29uY190MSIsICJsbl9NX2NvbmNfdDEiLCAibG5fbXBvMSIsICJsbl9hYXQxIiwgImxuX25lbzEiLCAibG5fTF9jb25jX3QyIiwgImxuX01fY29uY190MiIsICJsbl9tcG8yIiwgImxuX2FhdDIiLCAibG5fbmVvMiIsICJsbl9yZWcyIiwgImxuX0xfY29uY190MyIsICJsbl9NX2NvbmNfdDMiLCJsbl9tcG8zIiwgImxuX2FhdDMiLCAibG5fbmVvMyIpCiAKZXhwb192YXIgPC0gYygiTG4gQ29ydGlzb2wgKHVnL2RMKSIpIAogCm91dF92YXIgPC0gYygiTG4gTGFjdHVsb3NlIEFnZSAzIG1vbnRocyAobW1vbC9MKSIsICJMbiBNYW5uaXRvbCBBZ2UgMyBtb250aHMgKG1tb2wvTCkiLCAiTG4gTVBPIEFnZSAzIG1vbnRocyAobmcvbUwpIiwgIkxuIEFBVCBBZ2UgMyBtb250aHMobWcvZykiLCAiTG4gTkVPIEFnZSAzIG1vbnRocyAobm1vbC9MKSIsICJMbiBMYWN0dWxvc2UgQWdlIDE0IG1vbnRocyAobW1vbC9MKSIsICJMbiBNYW5uaXRvbCBBZ2UgMTQgbW9udGhzIChtbW9sL0wpIiwgIkxuIE1QTyBBZ2UgMTQgbW9udGhzIChuZy9tTCkiLCAiTG4gQUFUIEFnZSAxNCBtb250aHMobWcvZykiLCAiTG4gTkVPIEFnZSAxNCBtb250aHMgKG5tb2wvTCkiLCAiTG4gUkVHMc6yIEFnZSAxNCBtb250aHMgKMK1Zy9tTCkiLCAiTG4gTGFjdHVsb3NlIDI4IG1vbnRocyAobW1vbC9MKSIsICJMbiBNYW5uaXRvbCBBZ2UgMjggbW9udGhzIChtbW9sL0wpIiwgIkxuIE1QTyBBZ2UgMjggbW9udGhzIChuZy9tTCkiLCAiTG4gQUFUIEFnZSAyOCBtb250aHMobWcvZykiLCAiTG4gTkVPIEFnZSAyOCBtb250aHMgKG5tb2wvTCkiKQogCnRibDEgPC0gZ3Jvd3RoX3RibCgiTWF0ZXJuYWwgQ29ydGlzb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzIiwgZXhwb192YXIsIG91dF92YXIsIGV4cG9zdXJlLCBvdXRjb21lLCBIMSwgSDFhZGosIFQpCnRibDFmbGV4IDwtIGdyb3d0aF90YmxfZmxleCgiTWF0ZXJuYWwgQ29ydGlzb2wgYW5kIEVFRCIsIGV4cG9fdmFyLCBvdXRfdmFyLCBleHBvc3VyZSwgb3V0Y29tZSwgSDEsIEgxYWRqLCBULCAxLjEsIDEuNCkKdGJsMXN1cHAgPC0gZ3Jvd3RoX3RibCgiTWF0ZXJuYWwgQ29ydGlzb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzIiwgZXhwb192YXIsIG91dF92YXIsIGV4cG9zdXJlLCBvdXRjb21lLCBIMSwgSDFhZGopCnRibDFmbGV4c3VwcCA8LSBncm93dGhfdGJsX2ZsZXgoIk1hdGVybmFsIENvcnRpc29sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2VycyIsIGV4cG9fdmFyLCBvdXRfdmFyLCBleHBvc3VyZSwgb3V0Y29tZSwgSDEsIEgxYWRqKQogCiMjIyMgVGFibGUgMyBSZXN1bHRzICMjIyMKCmV4cG9zdXJlIDwtIGMoImxuX3ByZWdfZXN0cmkiKSAKb3V0Y29tZSA8LSBjKCJsbl9MX2NvbmNfdDEiLCAibG5fTV9jb25jX3QxIiwgImxuX21wbzEiLCAibG5fYWF0MSIsICJsbl9uZW8xIiwgImxuX0xfY29uY190MiIsICJsbl9NX2NvbmNfdDIiLCAibG5fbXBvMiIsICJsbl9hYXQyIiwgImxuX25lbzIiLCAibG5fcmVnMiIsICJsbl9MX2NvbmNfdDMiLCAibG5fTV9jb25jX3QzIiwibG5fbXBvMyIsICJsbl9hYXQzIiwgImxuX25lbzMiKQogCmV4cG9fdmFyIDwtIGMoIkxuIEVzdHJpb2wgKG5nL21MKSIpIAogCm91dF92YXIgPC0gYygiTG4gTGFjdHVsb3NlIEFnZSAzIG1vbnRocyAobW1vbC9MKSIsICJMbiBNYW5uaXRvbCBBZ2UgMyBtb250aHMgKG1tb2wvTCkiLCAiTG4gTVBPIEFnZSAzIG1vbnRocyAobmcvbUwpIiwgIkxuIEFBVCBBZ2UgMyBtb250aHMobWcvZykiLCAiTG4gTkVPIEFnZSAzIG1vbnRocyAobm1vbC9MKSIsICJMbiBMYWN0dWxvc2UgQWdlIDE0IG1vbnRocyAobW1vbC9MKSIsICJMbiBNYW5uaXRvbCBBZ2UgMTQgbW9udGhzIChtbW9sL0wpIiwgIkxuIE1QTyBBZ2UgMTQgbW9udGhzIChuZy9tTCkiLCAiTG4gQUFUIEFnZSAxNCBtb250aHMobWcvZykiLCAiTG4gTkVPIEFnZSAxNCBtb250aHMgKG5tb2wvTCkiLCAiTG4gUkVHMc6yIEFnZSAxNCBtb250aHMgKMK1Zy9tTCkiLCAiTG4gTGFjdHVsb3NlIDI4IG1vbnRocyAobW1vbC9MKSIsICJMbiBNYW5uaXRvbCBBZ2UgMjggbW9udGhzIChtbW9sL0wpIiwgIkxuIE1QTyBBZ2UgMjggbW9udGhzIChuZy9tTCkiLCAiTG4gQUFUIEFnZSAyOCBtb250aHMobWcvZykiLCAiTG4gTkVPIEFnZSAyOCBtb250aHMgKG5tb2wvTCkiKQogCnRibDMgPC0gZ3Jvd3RoX3RibCgiTWF0ZXJuYWwgRXN0cmlvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnMiLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgzLCBIM2FkaiwgVCkKdGJsM2ZsZXggPC0gZ3Jvd3RoX3RibF9mbGV4KCJNYXRlcm5hbCBFc3RyaW9sIGFuZCBFRUQiLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgzLCBIM2FkaiwgVCwgMS4xLCAxLjQpCnRibDNzdXBwIDwtIGdyb3d0aF90YmwoIk1hdGVybmFsIEVzdHJpb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzIiwgZXhwb192YXIsIG91dF92YXIsIGV4cG9zdXJlLCBvdXRjb21lLCBIMywgSDNhZGopCnRibDNmbGV4c3VwcCA8LSBncm93dGhfdGJsX2ZsZXgoIk1hdGVybmFsIEVzdHJpb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzIiwgZXhwb192YXIsIG91dF92YXIsIGV4cG9zdXJlLCBvdXRjb21lLCBIMywgSDNhZGopCiAKCmBgYAoKCmBgYHtyfQojIyMjIFNBVkUgVEFCTEVTICMjIyMKCndyaXRlLmNzdih0YmwxLCAnL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3RhYmxlcy9tYWluL3ByZWduYW5jeS1lZWQtdGFibGUxLmNzdicpCndyaXRlLmNzdih0Ymwxc3VwcCwgJy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC90YWJsZXMvc3VwcGxlbWVudGFyeS9lZWQtc3VwcHRhYmxlMS5jc3YnKQoKCiMjIyMgU0FWRSBUQUJMRVMgIyMjIwoKd3JpdGUuY3N2KHRibDMsJy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC90YWJsZXMvbWFpbi9wcmVnbmFuY3ktZWVkLXRhYmxlMy5jc3YnKQp3cml0ZS5jc3YodGJsM3N1cHAsICcvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvdGFibGVzL3N1cHBsZW1lbnRhcnkvZWVkLXN1cHB0YWJsZTMuY3N2JykKCnNhdmVfYXNfZG9jeCgiVGFibGUgMTogTWF0ZXJuYWwgQ29ydGlzb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzIiA9IHRibDFmbGV4LCAiVGFibGUgMzogTWF0ZXJuYWwgRXN0cmlvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnMiID0gdGJsM2ZsZXgsCiAgICAgICAgICAgICBwYXRoPScvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvdGFibGVzL3ByZWduYW5jeS1lZWQuZG9jeCcsIHByX3NlY3Rpb24gPSBzZWN0X3Byb3BlcnRpZXMpIAoKc2F2ZV9hc19kb2N4KCJUYWJsZSBTMTogTWF0ZXJuYWwgQ29ydGlzb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzIiA9IHRibDFmbGV4c3VwcCwgIlRhYmxlIFMzOiBNYXRlcm5hbCBFc3RyaW9sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2VycyIgPSB0YmwzZmxleHN1cHAsCiAgICAgICAgICAgICAgcGF0aD0nL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3RhYmxlcy9wcmVnbmFuY3ktZWVkLXN1cHBsZW1lbnRhcnkuZG9jeCcsIHByX3NlY3Rpb24gPSBzZWN0X3Byb3BlcnRpZXMpIAoKICAgICAgICAgICAgIAoKYGBgCgoKCgo=</div>
+<div id="rmd-source-code">LS0tDQp0aXRsZTogIlByZWduYW5jeS1FRUQgdGFibGVzLlIiDQpvdXRwdXQ6DQogIGh0bWxfbm90ZWJvb2s6IGRlZmF1bHQNCiAgd29yZF9kb2N1bWVudDogZGVmYXVsdA0KLS0tDQoNCmBgYHtyfQ0Kcm0obGlzdD1scygpKQ0KDQpybShsaXN0PWxzKCkpDQpsaWJyYXJ5KGJveHIpDQpsaWJyYXJ5KGRwbHlyKQ0KbGlicmFyeShnZ3Bsb3QyKQ0KbGlicmFyeShnZ2NvcnJwbG90KQ0KbGlicmFyeShncmlkRXh0cmEpDQoNCmxpYnJhcnkoZGV2dG9vbHMpDQojaW5zdGFsbF9naXRodWIoImJlbi1hcm5vbGQvd2FzaGIiKQ0KbGlicmFyeSh0aWR5dmVyc2UpDQpsaWJyYXJ5KGhhdmVuKQ0KbGlicmFyeSh3YXNoYikNCmxpYnJhcnkodG1sZSkNCmxpYnJhcnkoZm9yZWlnbikNCmxpYnJhcnkoZGF0YS50YWJsZSkNCmxpYnJhcnkoZGV2dG9vbHMpDQpsaWJyYXJ5KGthYmxlRXh0cmEpDQpsaWJyYXJ5KGhlcmUpDQpsaWJyYXJ5KGJveHIpDQpsaWJyYXJ5KGhlcmUpDQoNCnNvdXJjZSgidGFibGUtZnVuY3Rpb25zLlIiKQ0KYGBgDQoNCmBgYHtyfQ0KSDEgPC0gcmVhZFJEUygnL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3Jlc3VsdHMvdW5hZGp1c3RlZC9IMV9CSF9yZXMuUkRTJykNCkgzIDwtIHJlYWRSRFMoJy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC9yZXN1bHRzL3VuYWRqdXN0ZWQvSDNfQkhfcmVzLlJEUycpDQpIMWFkaiA8LSByZWFkUkRTKCcvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvcmVzdWx0cy9hZGp1c3RlZC9IMV9CSF9hZGpfcmVzLlJEUycpDQpIM2FkaiA8LSByZWFkUkRTKCcvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvcmVzdWx0cy9hZGp1c3RlZC9IM19CSF9hZGpfcmVzLlJEUycpDQoNCmZ1bGxfcmVzIDwtIHJiaW5kKEgxLCBIMykNCmZ1bGxfYWRqX3JlcyA8LSByYmluZChIMWFkaiwgSDNhZGopDQpgYGANCg0KYGBge3J9DQojIyMjIFRhYmxlIDEgUmVzdWx0cyAjIyMjDQojIyMgbmFtZTogc3RyaW5nIG5hbWUgb2YgZ3JvdXAgb2YgZXhwb3N1cmVzDQogICMjIyBleHBvX3ZhcjogdmVjdG9yIG9mIHN0cmluZyBleHBvc3VyZXMgdG8gaW5jbHVkZSBpbiB0YWJsZQ0KICAjIyMgb3V0X3ZhcjogdmVjdG9yIG9mIHN0cmluZyBvdXRjb21lcyB0byBpbmNsdWRlIGluIHRhYmxlDQogICMjIyBleHBvc3VyZTogdmVjdG9yIG9mIHN0cmluZyBleHBvc3VyZSB2YXJpYWJsZSBuYW1lcw0KICAjIyMgb3V0Y29tZTogdmVjdG9yIG9mIHN0cmluZyBvdXRjb21lIHZhcmlhYmxlIG5hbWVzDQogICMjIyByZXN1bHRzOiBkYXRhIGZyYW1lIHdpdGggdW5hZGp1c3RlZCByZXN1bHRzDQogICMjIyByZXN1bHRzX2FkajogZGF0YSBmcmFtZSB3aXRoIGFkanVzdGVkIHJlc3VsdHMNCiAgIyMjIGFkal9vbmx5OiBUIG9yIEYgaWYgVCB3aWxsIHByb2R1Y2UgdGFibGUgd2l0aCBvbmx5IHRoZSBhZGp1c3RlZCByZXN1bHRzLCBvdGhlcndpc2Ugd2lsbCBkaXNwbGF5IGFsbCByZXN1bHRzIHRvZ2V0aGVyDQogIA0KICAjIyMgdGhpcyBmdW5jdGlvbiBwcm9kdWNlcyBhIHRhYmxlIHRoYXQgY2FuIGJlIHNhdmVkIGFzIGEgY3N2DQoNCmV4cG9zdXJlIDwtIGMoImxuX3ByZWdfY29ydCIpIA0Kb3V0Y29tZSA8LSBjKCJsbl9MX2NvbmNfdDEiLCAibG5fTV9jb25jX3QxIiwgImxuX21wbzEiLCAibG5fYWF0MSIsICJsbl9uZW8xIiwgImxuX0xfY29uY190MiIsICJsbl9NX2NvbmNfdDIiLCAibG5fbXBvMiIsICJsbl9hYXQyIiwgImxuX25lbzIiLCAibG5fcmVnMiIsICJsbl9MX2NvbmNfdDMiLCAibG5fTV9jb25jX3QzIiwibG5fbXBvMyIsICJsbl9hYXQzIiwgImxuX25lbzMiKQ0KIA0KZXhwb192YXIgPC0gYygiTG4gQ29ydGlzb2wgKHVnL2RMKSIpIA0KIA0Kb3V0X3ZhciA8LSBjKCJMbiBMYWN0dWxvc2UgQWdlIDMgbW9udGhzIChtbW9sL0wpIiwgIkxuIE1hbm5pdG9sIEFnZSAzIG1vbnRocyAobW1vbC9MKSIsICJMbiBNUE8gQWdlIDMgbW9udGhzIChuZy9tTCkiLCAiTG4gQUFUIEFnZSAzIG1vbnRocyhtZy9nKSIsICJMbiBORU8gQWdlIDMgbW9udGhzIChubW9sL0wpIiwgIkxuIExhY3R1bG9zZSBBZ2UgMTQgbW9udGhzIChtbW9sL0wpIiwgIkxuIE1hbm5pdG9sIEFnZSAxNCBtb250aHMgKG1tb2wvTCkiLCAiTG4gTVBPIEFnZSAxNCBtb250aHMgKG5nL21MKSIsICJMbiBBQVQgQWdlIDE0IG1vbnRocyhtZy9nKSIsICJMbiBORU8gQWdlIDE0IG1vbnRocyAobm1vbC9MKSIsICJMbiBSRUcxzrIgQWdlIDE0IG1vbnRocyAowrVnL21MKSIsICJMbiBMYWN0dWxvc2UgMjggbW9udGhzIChtbW9sL0wpIiwgIkxuIE1hbm5pdG9sIEFnZSAyOCBtb250aHMgKG1tb2wvTCkiLCAiTG4gTVBPIEFnZSAyOCBtb250aHMgKG5nL21MKSIsICJMbiBBQVQgQWdlIDI4IG1vbnRocyhtZy9nKSIsICJMbiBORU8gQWdlIDI4IG1vbnRocyAobm1vbC9MKSIpDQogDQp0YmwxIDwtIGdyb3d0aF90YmwoIk1hdGVybmFsIENvcnRpc29sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2VycyIsIGV4cG9fdmFyLCBvdXRfdmFyLCBleHBvc3VyZSwgb3V0Y29tZSwgSDEsIEgxYWRqLCBUKQ0KdGJsMWZsZXggPC0gZ3Jvd3RoX3RibF9mbGV4KCJNYXRlcm5hbCBDb3J0aXNvbCBhbmQgRUVEIiwgZXhwb192YXIsIG91dF92YXIsIGV4cG9zdXJlLCBvdXRjb21lLCBIMSwgSDFhZGosIFQsIDEuMSwgMS40KQ0KdGJsMXN1cHAgPC0gZ3Jvd3RoX3RibCgiTWF0ZXJuYWwgQ29ydGlzb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzIiwgZXhwb192YXIsIG91dF92YXIsIGV4cG9zdXJlLCBvdXRjb21lLCBIMSwgSDFhZGopDQp0YmwxZmxleHN1cHAgPC0gZ3Jvd3RoX3RibF9mbGV4KCJNYXRlcm5hbCBDb3J0aXNvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnMiLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgxLCBIMWFkaikNCiANCiMjIyMgVGFibGUgMyBSZXN1bHRzICMjIyMNCg0KZXhwb3N1cmUgPC0gYygibG5fcHJlZ19lc3RyaSIpIA0Kb3V0Y29tZSA8LSBjKCJsbl9MX2NvbmNfdDEiLCAibG5fTV9jb25jX3QxIiwgImxuX21wbzEiLCAibG5fYWF0MSIsICJsbl9uZW8xIiwgImxuX0xfY29uY190MiIsICJsbl9NX2NvbmNfdDIiLCAibG5fbXBvMiIsICJsbl9hYXQyIiwgImxuX25lbzIiLCAibG5fcmVnMiIsICJsbl9MX2NvbmNfdDMiLCAibG5fTV9jb25jX3QzIiwibG5fbXBvMyIsICJsbl9hYXQzIiwgImxuX25lbzMiKQ0KIA0KZXhwb192YXIgPC0gYygiTG4gRXN0cmlvbCAobmcvbUwpIikgDQogDQpvdXRfdmFyIDwtIGMoIkxuIExhY3R1bG9zZSBBZ2UgMyBtb250aHMgKG1tb2wvTCkiLCAiTG4gTWFubml0b2wgQWdlIDMgbW9udGhzIChtbW9sL0wpIiwgIkxuIE1QTyBBZ2UgMyBtb250aHMgKG5nL21MKSIsICJMbiBBQVQgQWdlIDMgbW9udGhzKG1nL2cpIiwgIkxuIE5FTyBBZ2UgMyBtb250aHMgKG5tb2wvTCkiLCAiTG4gTGFjdHVsb3NlIEFnZSAxNCBtb250aHMgKG1tb2wvTCkiLCAiTG4gTWFubml0b2wgQWdlIDE0IG1vbnRocyAobW1vbC9MKSIsICJMbiBNUE8gQWdlIDE0IG1vbnRocyAobmcvbUwpIiwgIkxuIEFBVCBBZ2UgMTQgbW9udGhzKG1nL2cpIiwgIkxuIE5FTyBBZ2UgMTQgbW9udGhzIChubW9sL0wpIiwgIkxuIFJFRzHOsiBBZ2UgMTQgbW9udGhzICjCtWcvbUwpIiwgIkxuIExhY3R1bG9zZSAyOCBtb250aHMgKG1tb2wvTCkiLCAiTG4gTWFubml0b2wgQWdlIDI4IG1vbnRocyAobW1vbC9MKSIsICJMbiBNUE8gQWdlIDI4IG1vbnRocyAobmcvbUwpIiwgIkxuIEFBVCBBZ2UgMjggbW9udGhzKG1nL2cpIiwgIkxuIE5FTyBBZ2UgMjggbW9udGhzIChubW9sL0wpIikNCiANCnRibDMgPC0gZ3Jvd3RoX3RibCgiTWF0ZXJuYWwgRXN0cmlvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnMiLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgzLCBIM2FkaiwgVCkNCnRibDNmbGV4IDwtIGdyb3d0aF90YmxfZmxleCgiTWF0ZXJuYWwgRXN0cmlvbCBhbmQgRUVEIiwgZXhwb192YXIsIG91dF92YXIsIGV4cG9zdXJlLCBvdXRjb21lLCBIMywgSDNhZGosIFQsIDEuMSwgMS40KQ0KdGJsM3N1cHAgPC0gZ3Jvd3RoX3RibCgiTWF0ZXJuYWwgRXN0cmlvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnMiLCBleHBvX3Zhciwgb3V0X3ZhciwgZXhwb3N1cmUsIG91dGNvbWUsIEgzLCBIM2FkaikNCnRibDNmbGV4c3VwcCA8LSBncm93dGhfdGJsX2ZsZXgoIk1hdGVybmFsIEVzdHJpb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzIiwgZXhwb192YXIsIG91dF92YXIsIGV4cG9zdXJlLCBvdXRjb21lLCBIMywgSDNhZGopDQogDQoNCmBgYA0KDQoNCmBgYHtyfQ0KIyMjIyBTQVZFIFRBQkxFUyAjIyMjDQoNCndyaXRlLmNzdih0YmwxLCAnL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3RhYmxlcy9tYWluL3ByZWduYW5jeS1lZWQtdGFibGUxLmNzdicpDQp3cml0ZS5jc3YodGJsMXN1cHAsICcvVXNlcnMveGlhbnNoZW5neWFuL3ByZWduYW5jeS1lZWQvdGFibGVzL3N1cHBsZW1lbnRhcnkvZWVkLXN1cHB0YWJsZTEuY3N2JykNCg0KDQojIyMjIFNBVkUgVEFCTEVTICMjIyMNCg0Kd3JpdGUuY3N2KHRibDMsJy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC90YWJsZXMvbWFpbi9wcmVnbmFuY3ktZWVkLXRhYmxlMy5jc3YnKQ0Kd3JpdGUuY3N2KHRibDNzdXBwLCAnL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3RhYmxlcy9zdXBwbGVtZW50YXJ5L2VlZC1zdXBwdGFibGUzLmNzdicpDQoNCnNhdmVfYXNfZG9jeCgiVGFibGUgMTogTWF0ZXJuYWwgQ29ydGlzb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzIiA9IHRibDFmbGV4LCAiVGFibGUgMzogTWF0ZXJuYWwgRXN0cmlvbCBhbmQgQ2hpbGQgRUVEIEJpb21hcmtlcnMiID0gdGJsM2ZsZXgsDQogICAgICAgICAgICAgcGF0aD0nL1VzZXJzL3hpYW5zaGVuZ3lhbi9wcmVnbmFuY3ktZWVkL3RhYmxlcy9wcmVnbmFuY3ktZWVkLmRvY3gnLCBwcl9zZWN0aW9uID0gc2VjdF9wcm9wZXJ0aWVzKSANCg0Kc2F2ZV9hc19kb2N4KCJUYWJsZSBTMTogTWF0ZXJuYWwgQ29ydGlzb2wgYW5kIENoaWxkIEVFRCBCaW9tYXJrZXJzIiA9IHRibDFmbGV4c3VwcCwgIlRhYmxlIFMzOiBNYXRlcm5hbCBFc3RyaW9sIGFuZCBDaGlsZCBFRUQgQmlvbWFya2VycyIgPSB0YmwzZmxleHN1cHAsDQogICAgICAgICAgICAgIHBhdGg9Jy9Vc2Vycy94aWFuc2hlbmd5YW4vcHJlZ25hbmN5LWVlZC90YWJsZXMvcHJlZ25hbmN5LWVlZC1zdXBwbGVtZW50YXJ5LmRvY3gnLCBwcl9zZWN0aW9uID0gc2VjdF9wcm9wZXJ0aWVzKSANCg0KICAgICAgICAgICAgIA0KDQpgYGANCg0KDQoNCg0K</div>
 
 
 

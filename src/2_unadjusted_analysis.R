@@ -8,7 +8,7 @@ library(VIM)
 
 # Construct the path to the RDS file directly within the project folder
 #data_path <- here("bangladesh-cleaned-master-data.RDS")
-data_path <- "C:/Users/andre/Dropbox/WASHB-EE-analysis/bangladesh-cleaned-master-data.RDS"
+data_path <- "C:/Users/andre/OneDrive/Documents/washb_substudies/eed-substudy-data/bangladesh-cleaned-master-data_corrected_sampledates.RDS"
 
 
 

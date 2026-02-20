@@ -1,6 +1,8 @@
 ---
 title: "Pregnancy-EED tables.R"
-output: html_notebook
+output:
+  html_notebook: default
+  word_document: default
 ---
 
 ```{r}
