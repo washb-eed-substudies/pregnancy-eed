@@ -1,0 +1,14 @@
+here() starts at C:/Users/andre/OneDrive/Documents/washb_substudies/pregnancy-eed/.claude/worktrees/gallant-yalow-2085a4
+
+Attaching package: 'dplyr'
+
+The following objects are masked from 'package:stats':
+
+    filter, lag
+
+The following objects are masked from 'package:base':
+
+    intersect, setdiff, setequal, union
+
+Warning message:
+package 'stringr' was built under R version 4.4.3 

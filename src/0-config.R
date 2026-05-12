@@ -48,6 +48,54 @@ library(boxr)
 #box_auth()
 #d <- box_read(871638120165) %>% filter(pregnancy_immune == 1)
 
+#-------------------------------------------------------------------------------
+# Dataset path resolution
+#
+# Canonical dataset used for the published pregnancy-EED tables:
+#   bangladesh-cleaned-master-data_corrected_sampledates.RDS
+#
+# Resolution order:
+#   1. Environment variable PREGEED_DATA_PATH (highest priority)
+#   2. First matching path in eed_data_candidates below
+#
+# To swap datasets without editing scripts, set:
+#   Sys.setenv(PREGEED_DATA_PATH = "/path/to/file.RDS|.csv")
+#-------------------------------------------------------------------------------
+eed_data_candidates <- c(
+  "C:/Users/andre/OneDrive/Documents/washb_substudies/eed-substudy-data/bangladesh-cleaned-master-data_corrected_sampledates.RDS",
+  "/Users/audrielin/Dropbox/WBB-EE-analysis/bangladesh-cleaned-master-data_corrected_sampledates.RDS",
+  "/Users/sophiatan/Dropbox/WASH/bangladesh-cleaned-master-data_corrected_sampledates.RDS",
+  "/Users/lisa/Dropbox/WASH/bangladesh-cleaned-master-data_corrected_sampledates.RDS"
+)
+
+resolve_eed_data_path <- function(candidates = eed_data_candidates) {
+  env_path <- Sys.getenv("PREGEED_DATA_PATH", unset = "")
+  if (nzchar(env_path)) {
+    if (!file.exists(env_path)) {
+      stop("PREGEED_DATA_PATH set but file does not exist: ", env_path)
+    }
+    return(env_path)
+  }
+  hit <- candidates[file.exists(candidates)]
+  if (length(hit) == 0) {
+    stop("No EED dataset found. Set PREGEED_DATA_PATH or add a path to ",
+         "eed_data_candidates in src/0-config.R.")
+  }
+  hit[1]
+}
+
+load_eed_data <- function(path = resolve_eed_data_path()) {
+  message("Loading EED data from: ", path)
+  ext <- tolower(tools::file_ext(path))
+  if (ext == "rds") {
+    readRDS(path)
+  } else if (ext == "csv") {
+    read.csv(path, stringsAsFactors = FALSE)
+  } else {
+    stop("Unsupported data file extension: ", ext)
+  }
+}
+
 theme_ki<-function(){
   theme_bw() %+replace%
     theme(

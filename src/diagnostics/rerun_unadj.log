@@ -1,0 +1,660 @@
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.6.0
+✔ ggplot2   4.0.2     ✔ tibble    3.2.1
+✔ lubridate 1.9.3     ✔ tidyr     1.3.1
+✔ purrr     1.0.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Welcome to the washb package
+Version: 0.2.2
+Created on 2018-11-07
+
+This software was developed with funding from the
+Bill & Melinda Gates Foundation (grant number OPPGD759).
+
+The package's reference manual and vignette are also online:
+https://ben-arnold.github.io/washb
+
+
+Attaching package: 'data.table'
+
+The following objects are masked from 'package:lubridate':
+
+    hour, isoweek, mday, minute, month, quarter, second, wday, week,
+    yday, year
+
+The following objects are masked from 'package:dplyr':
+
+    between, first, last
+
+The following object is masked from 'package:purrr':
+
+    transpose
+
+Loading required package: usethis
+
+Attaching package: 'kableExtra'
+
+The following object is masked from 'package:dplyr':
+
+    group_rows
+
+here() starts at C:/Users/andre/OneDrive/Documents/washb_substudies/pregnancy-eed/.claude/worktrees/gallant-yalow-2085a4
+Loading required package: nlme
+
+Attaching package: 'nlme'
+
+The following object is masked from 'package:dplyr':
+
+    collapse
+
+This is mgcv 1.9-1. For overview type 'help("mgcv-package")'.
+
+Attaching package: 'psych'
+
+The following objects are masked from 'package:ggplot2':
+
+    %+%, alpha
+
+Loading required package: colorspace
+Loading required package: grid
+VIM is ready to use.
+
+Suggestions and bug-reports can be submitted at: https://github.com/statistikat/VIM/issues
+
+Attaching package: 'VIM'
+
+The following object is masked from 'package:datasets':
+
+    sleep
+
+Loading required package: faraway
+
+Attaching package: 'faraway'
+
+The following object is masked from 'package:VIM':
+
+    diabetes
+
+The following object is masked from 'package:psych':
+
+    logit
+
+Loading required package: washbgam
+boxr: see `vignette("boxr")` on how to authorize to your Box account.
+Warning messages:
+1: package 'ggplot2' was built under R version 4.4.3 
+2: package 'stringr' was built under R version 4.4.3 
+3: package 'data.table' was built under R version 4.4.3 
+4: package 'devtools' was built under R version 4.4.3 
+5: package 'usethis' was built under R version 4.4.3 
+Loading EED data from: C:/Users/andre/OneDrive/Documents/washb_substudies/eed-substudy-data/bangladesh-cleaned-master-data_corrected_sampledates.RDS
+
+-----------------------------------------
+Dropping 1443 observations due to missing values in 1 or more variables
+ Final sample size: 344 
+-----------------------------------------
+Loading required package: rsample
+[1] "ln_preg_cort"
+[1] "ln_L_conc_t1"
+
+-----------------------------------------
+Dropping 1443 observations due to missing values in 1 or more variables
+ Final sample size: 344 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_M_conc_t1"
+
+-----------------------------------------
+Dropping 1443 observations due to missing values in 1 or more variables
+ Final sample size: 344 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_mpo1"
+
+-----------------------------------------
+Dropping 1504 observations due to missing values in 1 or more variables
+ Final sample size: 283 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_aat1"
+
+-----------------------------------------
+Dropping 1504 observations due to missing values in 1 or more variables
+ Final sample size: 283 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_neo1"
+
+-----------------------------------------
+Dropping 1504 observations due to missing values in 1 or more variables
+ Final sample size: 283 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_L_conc_t2"
+
+-----------------------------------------
+Dropping 1299 observations due to missing values in 1 or more variables
+ Final sample size: 488 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_M_conc_t2"
+
+-----------------------------------------
+Dropping 1299 observations due to missing values in 1 or more variables
+ Final sample size: 488 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_mpo2"
+
+-----------------------------------------
+Dropping 1283 observations due to missing values in 1 or more variables
+ Final sample size: 504 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_aat2"
+
+-----------------------------------------
+Dropping 1283 observations due to missing values in 1 or more variables
+ Final sample size: 504 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_neo2"
+
+-----------------------------------------
+Dropping 1283 observations due to missing values in 1 or more variables
+ Final sample size: 504 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_reg2"
+
+-----------------------------------------
+Dropping 1284 observations due to missing values in 1 or more variables
+ Final sample size: 503 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_L_conc_t3"
+
+-----------------------------------------
+Dropping 1265 observations due to missing values in 1 or more variables
+ Final sample size: 522 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_M_conc_t3"
+
+-----------------------------------------
+Dropping 1265 observations due to missing values in 1 or more variables
+ Final sample size: 522 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_mpo3"
+
+-----------------------------------------
+Dropping 1259 observations due to missing values in 1 or more variables
+ Final sample size: 528 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_aat3"
+
+-----------------------------------------
+Dropping 1259 observations due to missing values in 1 or more variables
+ Final sample size: 528 
+-----------------------------------------
+[1] "ln_preg_cort"
+[1] "ln_neo3"
+
+-----------------------------------------
+Dropping 1259 observations due to missing values in 1 or more variables
+ Final sample size: 528 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_L_conc_t1"
+
+-----------------------------------------
+Dropping 1440 observations due to missing values in 1 or more variables
+ Final sample size: 347 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_M_conc_t1"
+
+-----------------------------------------
+Dropping 1440 observations due to missing values in 1 or more variables
+ Final sample size: 347 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_mpo1"
+
+-----------------------------------------
+Dropping 1501 observations due to missing values in 1 or more variables
+ Final sample size: 286 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_aat1"
+
+-----------------------------------------
+Dropping 1501 observations due to missing values in 1 or more variables
+ Final sample size: 286 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_neo1"
+
+-----------------------------------------
+Dropping 1501 observations due to missing values in 1 or more variables
+ Final sample size: 286 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_L_conc_t2"
+
+-----------------------------------------
+Dropping 1294 observations due to missing values in 1 or more variables
+ Final sample size: 493 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_M_conc_t2"
+
+-----------------------------------------
+Dropping 1294 observations due to missing values in 1 or more variables
+ Final sample size: 493 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_mpo2"
+
+-----------------------------------------
+Dropping 1279 observations due to missing values in 1 or more variables
+ Final sample size: 508 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_aat2"
+
+-----------------------------------------
+Dropping 1279 observations due to missing values in 1 or more variables
+ Final sample size: 508 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_neo2"
+
+-----------------------------------------
+Dropping 1279 observations due to missing values in 1 or more variables
+ Final sample size: 508 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_reg2"
+
+-----------------------------------------
+Dropping 1280 observations due to missing values in 1 or more variables
+ Final sample size: 507 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_L_conc_t3"
+
+-----------------------------------------
+Dropping 1260 observations due to missing values in 1 or more variables
+ Final sample size: 527 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_M_conc_t3"
+
+-----------------------------------------
+Dropping 1260 observations due to missing values in 1 or more variables
+ Final sample size: 527 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_mpo3"
+
+-----------------------------------------
+Dropping 1254 observations due to missing values in 1 or more variables
+ Final sample size: 533 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_aat3"
+
+-----------------------------------------
+Dropping 1254 observations due to missing values in 1 or more variables
+ Final sample size: 533 
+-----------------------------------------
+[1] "logCRP"
+[1] "ln_neo3"
+
+-----------------------------------------
+Dropping 1254 observations due to missing values in 1 or more variables
+ Final sample size: 533 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_L_conc_t1"
+
+-----------------------------------------
+Dropping 1440 observations due to missing values in 1 or more variables
+ Final sample size: 347 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_M_conc_t1"
+
+-----------------------------------------
+Dropping 1440 observations due to missing values in 1 or more variables
+ Final sample size: 347 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_mpo1"
+
+-----------------------------------------
+Dropping 1501 observations due to missing values in 1 or more variables
+ Final sample size: 286 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_aat1"
+
+-----------------------------------------
+Dropping 1501 observations due to missing values in 1 or more variables
+ Final sample size: 286 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_neo1"
+
+-----------------------------------------
+Dropping 1501 observations due to missing values in 1 or more variables
+ Final sample size: 286 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_L_conc_t2"
+
+-----------------------------------------
+Dropping 1294 observations due to missing values in 1 or more variables
+ Final sample size: 493 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_M_conc_t2"
+
+-----------------------------------------
+Dropping 1294 observations due to missing values in 1 or more variables
+ Final sample size: 493 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_mpo2"
+
+-----------------------------------------
+Dropping 1279 observations due to missing values in 1 or more variables
+ Final sample size: 508 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_aat2"
+
+-----------------------------------------
+Dropping 1279 observations due to missing values in 1 or more variables
+ Final sample size: 508 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_neo2"
+
+-----------------------------------------
+Dropping 1279 observations due to missing values in 1 or more variables
+ Final sample size: 508 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_reg2"
+
+-----------------------------------------
+Dropping 1280 observations due to missing values in 1 or more variables
+ Final sample size: 507 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_L_conc_t3"
+
+-----------------------------------------
+Dropping 1260 observations due to missing values in 1 or more variables
+ Final sample size: 527 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_M_conc_t3"
+
+-----------------------------------------
+Dropping 1260 observations due to missing values in 1 or more variables
+ Final sample size: 527 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_mpo3"
+
+-----------------------------------------
+Dropping 1254 observations due to missing values in 1 or more variables
+ Final sample size: 533 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_aat3"
+
+-----------------------------------------
+Dropping 1254 observations due to missing values in 1 or more variables
+ Final sample size: 533 
+-----------------------------------------
+[1] "logAGP"
+[1] "ln_neo3"
+
+-----------------------------------------
+Dropping 1254 observations due to missing values in 1 or more variables
+ Final sample size: 533 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_L_conc_t1"
+
+-----------------------------------------
+Dropping 1513 observations due to missing values in 1 or more variables
+ Final sample size: 274 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_M_conc_t1"
+
+-----------------------------------------
+Dropping 1513 observations due to missing values in 1 or more variables
+ Final sample size: 274 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_mpo1"
+
+-----------------------------------------
+Dropping 1564 observations due to missing values in 1 or more variables
+ Final sample size: 223 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_aat1"
+
+-----------------------------------------
+Dropping 1564 observations due to missing values in 1 or more variables
+ Final sample size: 223 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_neo1"
+
+-----------------------------------------
+Dropping 1564 observations due to missing values in 1 or more variables
+ Final sample size: 223 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_L_conc_t2"
+
+-----------------------------------------
+Dropping 1382 observations due to missing values in 1 or more variables
+ Final sample size: 405 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_M_conc_t2"
+
+-----------------------------------------
+Dropping 1382 observations due to missing values in 1 or more variables
+ Final sample size: 405 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_mpo2"
+
+-----------------------------------------
+Dropping 1365 observations due to missing values in 1 or more variables
+ Final sample size: 422 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_aat2"
+
+-----------------------------------------
+Dropping 1365 observations due to missing values in 1 or more variables
+ Final sample size: 422 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_neo2"
+
+-----------------------------------------
+Dropping 1365 observations due to missing values in 1 or more variables
+ Final sample size: 422 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_reg2"
+
+-----------------------------------------
+Dropping 1366 observations due to missing values in 1 or more variables
+ Final sample size: 421 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_L_conc_t3"
+
+-----------------------------------------
+Dropping 1289 observations due to missing values in 1 or more variables
+ Final sample size: 498 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_M_conc_t3"
+
+-----------------------------------------
+Dropping 1289 observations due to missing values in 1 or more variables
+ Final sample size: 498 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_mpo3"
+
+-----------------------------------------
+Dropping 1283 observations due to missing values in 1 or more variables
+ Final sample size: 504 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_aat3"
+
+-----------------------------------------
+Dropping 1283 observations due to missing values in 1 or more variables
+ Final sample size: 504 
+-----------------------------------------
+[1] "sumscore_t0_mom_Z"
+[1] "ln_neo3"
+
+-----------------------------------------
+Dropping 1283 observations due to missing values in 1 or more variables
+ Final sample size: 504 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_L_conc_t1"
+
+-----------------------------------------
+Dropping 1443 observations due to missing values in 1 or more variables
+ Final sample size: 344 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_M_conc_t1"
+
+-----------------------------------------
+Dropping 1443 observations due to missing values in 1 or more variables
+ Final sample size: 344 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_mpo1"
+
+-----------------------------------------
+Dropping 1504 observations due to missing values in 1 or more variables
+ Final sample size: 283 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_aat1"
+
+-----------------------------------------
+Dropping 1504 observations due to missing values in 1 or more variables
+ Final sample size: 283 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_neo1"
+
+-----------------------------------------
+Dropping 1504 observations due to missing values in 1 or more variables
+ Final sample size: 283 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_L_conc_t2"
+
+-----------------------------------------
+Dropping 1299 observations due to missing values in 1 or more variables
+ Final sample size: 488 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_M_conc_t2"
+
+-----------------------------------------
+Dropping 1299 observations due to missing values in 1 or more variables
+ Final sample size: 488 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_mpo2"
+
+-----------------------------------------
+Dropping 1283 observations due to missing values in 1 or more variables
+ Final sample size: 504 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_aat2"
+
+-----------------------------------------
+Dropping 1283 observations due to missing values in 1 or more variables
+ Final sample size: 504 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_neo2"
+
+-----------------------------------------
+Dropping 1283 observations due to missing values in 1 or more variables
+ Final sample size: 504 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_reg2"
+
+-----------------------------------------
+Dropping 1284 observations due to missing values in 1 or more variables
+ Final sample size: 503 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_L_conc_t3"
+
+-----------------------------------------
+Dropping 1265 observations due to missing values in 1 or more variables
+ Final sample size: 522 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_M_conc_t3"
+
+-----------------------------------------
+Dropping 1265 observations due to missing values in 1 or more variables
+ Final sample size: 522 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_mpo3"
+
+-----------------------------------------
+Dropping 1259 observations due to missing values in 1 or more variables
+ Final sample size: 528 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_aat3"
+
+-----------------------------------------
+Dropping 1259 observations due to missing values in 1 or more variables
+ Final sample size: 528 
+-----------------------------------------
+[1] "ln_preg_estri"
+[1] "ln_neo3"
+
+-----------------------------------------
+Dropping 1259 observations due to missing values in 1 or more variables
+ Final sample size: 528 
+-----------------------------------------

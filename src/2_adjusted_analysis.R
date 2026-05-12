@@ -4,12 +4,9 @@ rm(list=ls())
 source(here::here("src/0-config.R"))
 source(here::here("functions/cowboy_glm.R"))
 
-# Construct the path to the RDS file directly within the project folder
-#data_path <- here("bangladesh-cleaned-master-data.RDS")
-data_path <- "C:/Users/andre/OneDrive/Documents/washb_substudies/eed-substudy-data/bangladesh-cleaned-master-data_corrected_sampledates.RDS"
-
-# Read the data from the RDS file
-d <- readRDS(data_path)
+# Load dataset via configurable resolver (see src/0-config.R).
+# Override the path by setting Sys.setenv(PREGEED_DATA_PATH = "...") before sourcing.
+d <- load_eed_data()
 
 #Set list of adjustment variables
 #Make vectors of adjustment variable names

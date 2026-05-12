@@ -112,12 +112,12 @@ washb_glm_lasso_boot <- function(data, Y, X, pair = NULL, W, forcedW = NULL, V =
     #NOTE: need to verify the p-value calculation for binary outcomes, so not reporting yet
     
     if (family == "gaussian") {
-      modelfit <- data.frame(est = fit$boot.coefs[2], ci.lb = fit$percentile.interval[2, 
+      modelfit <- data.frame(N = n.sub, est = fit$boot.coefs[2], ci.lb = fit$percentile.interval[2,
                                                                                       1], ci.ub = fit$percentile.interval[2, 2], se = fit$boot.sds[2], pval= fit$boot.pval)
     }else{
-      modelfit <- data.frame(RR = exp(fit$boot.coefs[2]), 
-                             est = fit$boot.coefs[2], ci.lb = exp(fit$percentile.interval[2, 
-                                                                                          1]), ci.ub = exp(fit$percentile.interval[2, 
+      modelfit <- data.frame(N = n.sub, RR = exp(fit$boot.coefs[2]),
+                             est = fit$boot.coefs[2], ci.lb = exp(fit$percentile.interval[2,
+                                                                                          1]), ci.ub = exp(fit$percentile.interval[2,
                                                                                                                                    2]), se = fit$boot.sds[2])
     }
   

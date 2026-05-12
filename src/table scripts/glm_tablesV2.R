@@ -83,8 +83,12 @@ df <- df %>%
 
 
 ## ── Helper columns ─────────────────────────────────────────────────────────
+# Backwards compatibility: older results RDS files may not have an N column.
+if (!"N" %in% names(df)) df$N <- NA_integer_
+
 df <- df %>%
   mutate(
+    N_fmt = ifelse(is.na(N), "—", as.character(N)),
     sig = case_when( pval < .001 ~ "***",
                      pval < .01  ~ "**",
                      pval < .05  ~ "*",
@@ -109,14 +113,14 @@ df <- df %>%
 ## ── Flextable theme helper ─────────────────────────────────────────────────
 make_ft <- function(tbl, caption_txt){
   tbl %>% flextable() %>%
-    set_header_labels(X = "Exposure", Y = "Outcome",
+    set_header_labels(X = "Exposure", Y = "Outcome", N_fmt = "N",
                       est_ci = "Estimate (95% CI)",
                       pval_fmt = "p-value", qval_fmt = "FDR p-value") %>%
     theme_booktabs() %>%                       # clean “book-tabs” rules
     fontsize(part = "all", size = 10) %>%
     font(fontname = "Times New Roman", part = "all") %>%
-    align(j = 3:5, align = "center", part = "all") %>%  # numeric cols centered
-    width(j = ~ est_ci + pval_fmt + qval_fmt, width = 1.1) %>%
+    align(j = 3:6, align = "center", part = "all") %>%  # numeric cols centered
+    width(j = ~ N_fmt + est_ci + pval_fmt + qval_fmt, width = 1.0) %>%
     autofit() %>%
     fix_border_issues() %>%
     set_caption(caption_txt, style = "Table Caption") %>%
@@ -143,7 +147,7 @@ for(h in levels(df$hypothesis)){
   tbl <- df %>% filter(hypothesis == h) %>%
     mutate(across(c(X,Y), ~ ifelse(.x %in% names(variable_labels),
                                    variable_labels[.x], .x))) %>%
-    select(X, Y, est_ci, pval_fmt, qval_fmt)
+    select(X, Y, N_fmt, est_ci, pval_fmt, qval_fmt)
   
   ft <- make_ft(tbl, caption_txt = str_glue("Table {match(h, levels(df$hypothesis))}. {hyp_titles[h]}"))
   
